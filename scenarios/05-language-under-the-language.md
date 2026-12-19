@@ -32,6 +32,10 @@ Someone has to break the [training-data lock-in](../concepts/inertia-lock-in.md)
 - A major model vendor publishes its own target format or language.
 - Agent languages or intermediate representations used in production, not only in experiments.
 
+### Observed
+
+- **December 2026: Anthropic released [Rattle](../languages/rattle.md).** The first signal is met, but not in the form this scenario expected. Rattle is a readable Rust-like language whose contracts a human is meant to read, not a hidden intermediate representation. It is a research preview, so the second signal is not met.
+
 ## Objections
 
 - Compiling to existing languages solves the ecosystem problem, not the training-data problem. See [cold start](../languages/cold-start.md).
@@ -41,4 +45,6 @@ Someone has to break the [training-data lock-in](../concepts/inertia-lock-in.md)
 ## Related
 
 - [Existing projects](../languages/existing-projects.md): ll-lang, ALaS
+- [Rattle](../languages/rattle.md)
+- [Anthropic's work around agent-written code](../findings/anthropic-verification-work.md)
 - [Design trajectory](../languages/design-trajectory.md)

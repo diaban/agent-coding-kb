@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: Existing projects
-description: Experimental agent languages (ll-lang, ALaS) and related production languages.
+description: Experimental agent languages (ll-lang, ALaS, Rattle) and related production languages.
 tags:
 - languages
 - projects
@@ -39,6 +39,11 @@ Projects building languages for agents mostly put forward reliability, not compa
 
 **To clarify.** The second synthesis described ALaS once as a language and once as a tool "designed to orchestrate agents rather than to write applications". The repository should be read to settle which it is.
 
+## Rattle
+
+- A Rust-like language released by Anthropic in December 2026 as a research preview, with contracts proved in its own proof assistant, AnTT, down to the x86 executable.
+- Unlike ll-lang and ALaS, it comes from a company that trains models. See [Rattle](rattle.md).
+
 ## Related ideas already in production languages
 
 - **Unison** stores code as a hashed syntax tree.
@@ -49,12 +54,13 @@ Projects building languages for agents mostly put forward reliability, not compa
 ## Objections
 
 - Descriptions here come from the projects' own presentation and have not been tested.
-- Both projects face the obstacle common to any new agent language: no training data. See [cold start](cold-start.md).
+- ll-lang and ALaS face the obstacle common to any new agent language: no training data. See [cold start](cold-start.md).
 
 ## Related
 
 - [Scenario 5: the language under the language](../scenarios/05-language-under-the-language.md)
 - [Design trajectory](design-trajectory.md)
+- [Rattle](rattle.md)
 
 [^ll-lang]: ll-lang, GitHub repository
 [^alas]: ALaS, GitHub repository

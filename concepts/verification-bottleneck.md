@@ -39,6 +39,7 @@ The value of a team moves with the bottleneck. A large, trustworthy test suite b
 
 ## Related
 
+- [Anthropic's work around agent-written code](../findings/anthropic-verification-work.md): reviewing 20% of a rewrite, then proofs
 - [Precedents](../precedents/overview.md): the same shift in other industries
 - [Inertia and lock-in](inertia-lock-in.md)
 - [Scenario 2: the specification becomes the language](../scenarios/02-spec-as-language.md)

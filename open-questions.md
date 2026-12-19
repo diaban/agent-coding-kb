@@ -30,3 +30,9 @@ generated:
 11. **What would make adoption go backwards?** Which incident rate or cost would lead teams to restore systematic review? See [scenario 4](scenarios/04-backlash.md).
 12. **Is the lock-in loop measurable?** Is the share of a few languages in generated code actually rising?
 13. **What happens to existing code?** Both syntheses reason about new code. Most code in production was written by humans and has to be maintained.
+
+## Added after the release of Rattle (December 2026)
+
+14. **Can humans read formal contracts?** If the reviewer reads only contracts and specifications, contracts become the new code to review. See [Rattle](languages/rattle.md).
+15. **What checks a specification against intent?** A proof shows code matches its contract, not that the contract says what was meant.
+16. **What replaces the oracle?** Agent rewrites have been checked against an older implementation. What checks new software that has no predecessor? See [Anthropic's work around agent-written code](findings/anthropic-verification-work.md).

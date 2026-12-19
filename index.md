@@ -12,6 +12,7 @@ okf_version: "0.2"
 
 * [Findings](findings/) - index of this directory
 * [AI is the main author of new code in several large companies](findings/ai-authored-code.md) - AI writes the majority of new code in several large companies.
+* [Anthropic's work around agent-written code](findings/anthropic-verification-work.md) - Rattle follows a year of Anthropic projects where agents rewrote large systems and were checked by oracles, then by proofs.
 * [Automated checks are taking over from review](findings/automated-checks.md) - Automated checks are replacing line-by-line human review.
 * [Human review no longer keeps up](findings/review-bottleneck.md) - Human review capacity no longer keeps up with generated code.
 
@@ -53,7 +54,8 @@ okf_version: "0.2"
 * [Languages](languages/) - index of this directory
 * [The cold-start problem](languages/cold-start.md) - A new agent language has no training data; three routes to reduce that cost.
 * [Design trajectory for an agent language](languages/design-trajectory.md) - Five design steps toward a language built on guarantees instead of density.
-* [Existing projects](languages/existing-projects.md) - Experimental agent languages (ll-lang, ALaS) and related production languages.
+* [Existing projects](languages/existing-projects.md) - Experimental agent languages (ll-lang, ALaS, Rattle) and related production languages.
+* [Rattle: Anthropic's verified Rust-like language](languages/rattle.md) - Anthropic's research language whose contracts are proved by an agent-oriented proof assistant down to the x86 executable.
 * [Real vs overrated limits of current languages](languages/real-vs-overrated-limits.md) - Which limits of current languages really hinder agents and which are overrated.
 
 # Archive
