@@ -126,7 +126,9 @@ These links are reasoned arguments, not measurements. The pressures themselves a
 
 ## Keeping it up to date
 
-1. Change the signal's row, with a dated piece of evidence.
+Follow the [observatory method](../observatory/method.md), which says what evidence is enough to change a state.
+
+1. Log the event in the [observations](../observatory/observations.md), then change the signal's row.
 2. Change the symbol in the scenario's box in the graph, and its class (`seen`, `part` or `unk`) if the colour changes.
 3. Update the sentence at the top and add a line to the [log](../log.md).
 

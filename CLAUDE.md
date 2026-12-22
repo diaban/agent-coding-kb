@@ -4,13 +4,17 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this repository is
 
-A knowledge base, not a codebase. It contains only markdown and has no build or test step. The only checks are the OpenKnowledge ones described at the end of this file. It is an [Open Knowledge Format](https://github.com/GoogleCloudPlatform/open-knowledge-format) (OKF) v0.2 bundle about what happens to software practice and programming languages once agents write most code and humans read little of it. `README.md` holds the thesis and the map. Read it before you edit any content.
+An observatory of trends in AI-assisted software development, kept as a knowledge base, not a codebase. Its output is dated reports that help anticipate changes. It contains only markdown and has no build or test step. The only checks are the OpenKnowledge ones described at the end of this file. It is an [Open Knowledge Format](https://github.com/GoogleCloudPlatform/open-knowledge-format) (OKF) v0.2 bundle about what happens to software practice and programming languages once agents write most code and humans read little of it. `README.md` holds the thesis and the map. Read it before you edit any content.
 
 ## The argument the notes must stay consistent with
 
 - **Verification is the scarce resource, not writing.** See `concepts/verification-bottleneck.md`.
 - **An agent language is judged on guarantees, not token density.** This reverses `archive/v1.md`, which argued for token-dense languages and direct AST generation. New notes must not bring back the v1 "token tax" position as current thinking. The README section "What changed since v1" describes the reversal.
 - Scenarios and their ranking are judgments, not forecasts. Dates for future stages are estimates. Notes should say so rather than present them as predictions.
+
+## Producing a report
+
+When asked for a report, follow `observatory/method.md` step by step and copy the structure of `reports/template.md` into `reports/YYYY-MM-DD.md`. In short: search every signal in `scenarios/signal-map.md`, search outside the map, open primary sources, log events in `observatory/observations.md`, settle or revise `observatory/forecasts.md`, then write. Never rewrite a published report. Never erase an old forecast value.
 
 ## Note conventions
 

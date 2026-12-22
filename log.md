@@ -1,6 +1,7 @@
 # Bundle Update Log
 
 ## 2026-12-22
+* **Creation**: Turned the base into an observatory: [method](/observatory/method.md), [observations](/observatory/observations.md), [forecasts](/observatory/forecasts.md) and a [report template](/reports/template.md).
 * **Creation**: Added [pressures and barriers](/findings/pressures-and-barriers.md), [scenario 7](/scenarios/07-retrofitted-proofs.md) and [scenario 8](/scenarios/08-statistical-trust.md), after a web search.
 * **Update**: Reassessed five signals, added six, and revised the ranking in the [overview](/scenarios/overview.md).
 * **Update**: Made [scenario 1](/scenarios/01-lock-in.md) conditional on continued productivity gains, with signal 1.4 and two links in the [signal map](/scenarios/signal-map.md).

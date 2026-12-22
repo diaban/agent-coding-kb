@@ -4,9 +4,21 @@ okf_version: "0.2"
 
 # Start here
 
-* [Agent coding knowledge base](README.md) - Thesis, map and status of the agent coding knowledge base.
+* [Agent coding observatory](README.md) - Purpose, thesis and map of an observatory of trends in AI-assisted software development.
 * [Open questions](open-questions.md) - Questions this knowledge base does not answer.
 * [Sources](sources.md) - Every figure in the bundle with its source and verification status.
+
+# Observatory
+
+* [Observatory](observatory/) - index of this directory
+* [Observatory method](observatory/method.md) - How the observatory collects evidence, changes a signal, makes forecasts and writes a report.
+* [Forecasts](observatory/forecasts.md) - Dated, checkable forecasts with probabilities, so the observatory can be scored.
+* [Observations](observatory/observations.md) - Dated events that moved, or failed to move, a signal; newest first.
+
+# Reports
+
+* [Reports](reports/) - index of this directory
+* [Report template](reports/template.md) - Structure to copy for each observatory report.
 
 # Findings
 
