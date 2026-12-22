@@ -7,4 +7,5 @@
 * [Inertia and lock-in](inertia-lock-in.md) - Why agents keep writing human languages: a self-reinforcing lock-in.
 * [Ironies of automation](ironies-of-automation.md) - Supervising automation erodes the skill needed to take over when it fails.
 * [Separation between producer and verifier](producer-verifier-separation.md) - Whoever produces the work should not certify it.
+* [The review ceiling](review-ceiling.md) - Human review caps the productivity agents can bring; removing it takes a deterministic check of code against its spec.
 * [The verification bottleneck](verification-bottleneck.md) - The scarce resource moves from writing code to verifying it.

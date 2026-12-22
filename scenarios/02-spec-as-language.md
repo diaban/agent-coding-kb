@@ -32,6 +32,7 @@ It changes what humans read without requiring any new programming language. It i
 
 - Teams that version specs and regenerate code on each change.
 - Full rewrites and migrations handed to agents. Google is reported to have announced a complex migration running six times faster than a year earlier; this figure has no source in the synthesis (see [sources](../sources.md)).
+- Teams that drop line-by-line review and say what replaces it. See [review ceiling](../concepts/review-ceiling.md).
 - "Done" defined as commands that must pass (already visible, see [automated checks](../findings/automated-checks.md)).
 
 ## Objections

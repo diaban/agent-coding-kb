@@ -20,16 +20,20 @@ As of 22 December 2026, scenarios 2 and 5a have confirmed signals, 1 and 4 have 
 
 ```mermaid
 flowchart TB
+  F0(["Investors expect productivity gains"])
   F1(["Models know the popular languages best"])
-  F2(["Verification is the bottleneck"])
-  F3(["Unreviewed code causes incidents"])
+  F2(["Human review caps the gains"])
+  F3(["Review gets skipped, incidents rise"])
   S1["<b>1 Lock-in</b><br/>◐ ? ?"]
   S5A["<b>5a Verified agent language</b><br/>● ? ○ ?"]
   S4["<b>4 Backlash</b><br/>◐ ?"]
   S3["<b>3 All-harness</b><br/>? ?"]
-  S2["<b>2 Spec as language</b><br/>● ● ?"]
+  S2["<b>2 Spec as language</b><br/>● ● ? ◐"]
   S5B["<b>5b Language under the language</b><br/>?"]
   S6["<b>6 No language</b><br/>?"]
+  F0 --> F2
+  F0 --> F3
+  F0 --> S3
   F1 --> S1
   F2 --> S5A
   F2 --> S2
@@ -46,15 +50,15 @@ flowchart TB
   classDef seen fill:#1a7f4b,stroke:#0f5132,color:#ffffff
   classDef part fill:#f2b84b,stroke:#8a5a00,color:#1f1f1f
   classDef unk fill:#e6e6e6,stroke:#777777,color:#1f1f1f
-  class F1,F2,F3 force
+  class F0,F1,F2,F3 force
   class S2,S5A seen
   class S1,S4 part
   class S3,S5B,S6 unk
-  linkStyle 4,5,6 stroke:#1a7f4b,stroke-width:3px
-  linkStyle 7,8,9,10,11 stroke:#b3392f,stroke-width:2px
+  linkStyle 7,8,9 stroke:#1a7f4b,stroke-width:3px
+  linkStyle 10,11,12,13,14 stroke:#b3392f,stroke-width:2px
 ```
 
-**Reading it.** White: a cause. Boxes: scenarios, with one symbol per signal, in the order of the table below. Green arrow: helps. Red line ending in a cross: undercuts.
+**Reading it.** White: a pressure. Boxes: scenarios, with one symbol per signal, in the order of the table below. Green arrow: helps. Red line ending in a cross: undercuts.
 
 | Symbol | Meaning | Box colour |
 | --- | --- | --- |
@@ -75,6 +79,7 @@ Colour shows that something moved, **not how likely the scenario is**. The likel
 | 2.1 | "Done" means that checks pass | ● | Described at Stripe ([finding](../findings/automated-checks.md)); secondary source | Teams going back to full review |
 | 2.2 | Large rewrites handed to agents | ● | C compiler, Bun, Messages API ([finding](../findings/anthropic-verification-work.md)); all from Anthropic | The same outside AI companies |
 | 2.3 | Specs are versioned and code is regenerated from them | ? | None | A team that documents doing it |
+| 2.4 | Teams drop line-by-line review and say what replaces it | ◐ | About 20% of generated code reviewed closely in the Messages API rewrite, checked against the old service ([finding](../findings/anthropic-verification-work.md)); one case | Several teams, with incident figures |
 | 3.1 | Tasks solved by code that is never committed | ? | None | A measured share |
 | 3.2 | Agents turn their own traces into durable code | ? | None | A product that does it |
 | 4.1 | Incidents per pull request rise | ◐ | +243% reported by Faros ([finding](../findings/review-bottleneck.md)); unchecked, no baseline | The original study |
@@ -88,6 +93,7 @@ Colour shows that something moved, **not how likely the scenario is**. The likel
 
 ## The consequences
 
+- **One pressure, three outlets.** The expectation of productivity pushes against [human review](../concepts/review-ceiling.md). It can lead to proofs (2 and 5a), to disposable code (3), or to skipped review and incidents (4). The last is the cheapest in the short term. No source here measures this pressure.
 - **5a feeds 2.** If contracts are what humans review, a verified language is a formal version of the specification as language.
 - **1 helps 5a and hurts 5b.** A verified language can borrow familiar syntax. A hidden format cannot, and has no training data.
 - **4 could go either way.** If auditors accept proofs, it helps 5a. If they demand code a person can read, it hurts 5b and 6.
@@ -97,7 +103,7 @@ These links are reasoned arguments, not measurements.
 
 ## Objections
 
-- **Attention bias.** 5a and 2 look most advanced partly because Anthropic's projects are what this base looked at most closely. Ten of the sixteen signals have not been assessed.
+- **Attention bias.** 5a and 2 look most advanced partly because Anthropic's projects are what this base looked at most closely. Ten of the seventeen signals have not been assessed.
 - **Counting is not weighing.** One observed signal can matter more than three others.
 
 ## Keeping it up to date

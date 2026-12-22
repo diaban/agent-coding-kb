@@ -39,6 +39,7 @@ The value of a team moves with the bottleneck. A large, trustworthy test suite b
 
 ## Related
 
+- [The review ceiling](review-ceiling.md): why the pressure to remove review is strong, and what it would take
 - [Anthropic's work around agent-written code](../findings/anthropic-verification-work.md): reviewing 20% of a rewrite, then proofs
 - [Precedents](../precedents/overview.md): the same shift in other industries
 - [Inertia and lock-in](inertia-lock-in.md)
