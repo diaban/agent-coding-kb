@@ -1,6 +1,7 @@
 # Bundle Update Log
 
 ## 2026-12-22
+* **Update**: Made [scenario 1](/scenarios/01-lock-in.md) conditional on continued productivity gains, with signal 1.4 and two links in the [signal map](/scenarios/signal-map.md).
 * **Creation**: Added [the review ceiling](/concepts/review-ceiling.md), and the productivity pressure and signal 2.4 to the [signal map](/scenarios/signal-map.md).
 * **Creation**: Added the [signal map](/scenarios/signal-map.md) and [scenario 5a](/scenarios/05a-verified-agent-language.md).
 * **Update**: Split scenario 5 into 5a and [5b](/scenarios/05b-language-under-the-language.md) and revised the ranking in the [overview](/scenarios/overview.md). Rewrote [Rattle](/languages/rattle.md) and corrected [Anthropic's work](/findings/anthropic-verification-work.md) from the repository's own documents, replacing most press sources.

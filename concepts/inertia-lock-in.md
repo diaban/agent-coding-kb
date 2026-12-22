@@ -36,6 +36,7 @@ Each turn of the loop raises the cost of entry for any new language. A language 
 
 ## What could break it
 
+- A stall in the productivity gains available inside current languages. See [scenario 1](../scenarios/01-lock-in.md).
 - A strict profile of an existing language, which reuses the data. See [cold start](../languages/cold-start.md).
 - Verified synthetic data, which lets a language with strong guarantees generate its own training corpus.
 - A decision by a company that trains models. Whoever trains the models largely decides which language agents master.

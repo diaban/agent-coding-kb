@@ -24,7 +24,7 @@ flowchart TB
   F1(["Models know the popular languages best"])
   F2(["Human review caps the gains"])
   F3(["Review gets skipped, incidents rise"])
-  S1["<b>1 Lock-in</b><br/>◐ ? ?"]
+  S1["<b>1 Lock-in</b><br/>◐ ? ? ?"]
   S5A["<b>5a Verified agent language</b><br/>● ? ○ ?"]
   S4["<b>4 Backlash</b><br/>◐ ?"]
   S3["<b>3 All-harness</b><br/>? ?"]
@@ -34,6 +34,7 @@ flowchart TB
   F0 --> F2
   F0 --> F3
   F0 --> S3
+  F0 -->|"holds while gains last"| S1
   F1 --> S1
   F2 --> S5A
   F2 --> S2
@@ -46,6 +47,7 @@ flowchart TB
   S4 --x|"readable code required"| S6
   S3 --x|"one-off code"| S5A
   S3 --x|"one-off code"| S5B
+  F2 --x|"when gains stall"| S1
   classDef force fill:#ffffff,stroke:#555555,color:#1f1f1f
   classDef seen fill:#1a7f4b,stroke:#0f5132,color:#ffffff
   classDef part fill:#f2b84b,stroke:#8a5a00,color:#1f1f1f
@@ -54,8 +56,8 @@ flowchart TB
   class S2,S5A seen
   class S1,S4 part
   class S3,S5B,S6 unk
-  linkStyle 7,8,9 stroke:#1a7f4b,stroke-width:3px
-  linkStyle 10,11,12,13,14 stroke:#b3392f,stroke-width:2px
+  linkStyle 8,9,10 stroke:#1a7f4b,stroke-width:3px
+  linkStyle 11,12,13,14,15,16 stroke:#b3392f,stroke-width:2px
 ```
 
 **Reading it.** White: a pressure. Boxes: scenarios, with one symbol per signal, in the order of the table below. Green arrow: helps. Red line ending in a cross: undercuts.
@@ -76,6 +78,7 @@ Colour shows that something moved, **not how likely the scenario is**. The likel
 | 1.1 | Projects leave smaller languages for mainstream ones | ◐ | Bun moved from Zig to Rust ([finding](../findings/anthropic-verification-work.md)); one case | Several independent cases |
 | 1.2 | A few languages take a growing share of generated code | ? | None | A measured share, repeated over time |
 | 1.3 | Strict language profiles written for agents spread | ? | None | A widely used profile |
+| 1.4 | Productivity still improves without leaving current languages | ? | No trend established; the METR results point both ways ([finding](../findings/review-bottleneck.md)) | Repeated measures of delivery time, with review included |
 | 2.1 | "Done" means that checks pass | ● | Described at Stripe ([finding](../findings/automated-checks.md)); secondary source | Teams going back to full review |
 | 2.2 | Large rewrites handed to agents | ● | C compiler, Bun, Messages API ([finding](../findings/anthropic-verification-work.md)); all from Anthropic | The same outside AI companies |
 | 2.3 | Specs are versioned and code is regenerated from them | ? | None | A team that documents doing it |
@@ -93,6 +96,7 @@ Colour shows that something moved, **not how likely the scenario is**. The likel
 
 ## The consequences
 
+- **The lock is conditional.** The pressure for productivity keeps [scenario 1](01-lock-in.md) in place while current languages still deliver gains, and turns against it when they stall. Signal 1.4 is therefore the one to watch for a tipping point.
 - **One pressure, three outlets.** The expectation of productivity pushes against [human review](../concepts/review-ceiling.md). It can lead to proofs (2 and 5a), to disposable code (3), or to skipped review and incidents (4). The last is the cheapest in the short term. No source here measures this pressure.
 - **5a feeds 2.** If contracts are what humans review, a verified language is a formal version of the specification as language.
 - **1 helps 5a and hurts 5b.** A verified language can borrow familiar syntax. A hidden format cannot, and has no training data.
@@ -103,7 +107,7 @@ These links are reasoned arguments, not measurements.
 
 ## Objections
 
-- **Attention bias.** 5a and 2 look most advanced partly because Anthropic's projects are what this base looked at most closely. Ten of the seventeen signals have not been assessed.
+- **Attention bias.** 5a and 2 look most advanced partly because Anthropic's projects are what this base looked at most closely. Eleven of the eighteen signals have not been assessed.
 - **Counting is not weighing.** One observed signal can matter more than three others.
 
 ## Keeping it up to date
