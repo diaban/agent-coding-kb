@@ -1,8 +1,12 @@
 # Bundle Update Log
 
+## 2026-12-22
+* **Creation**: Added the [signal map](/scenarios/signal-map.md) and [scenario 5a](/scenarios/05a-verified-agent-language.md).
+* **Update**: Split scenario 5 into 5a and [5b](/scenarios/05b-language-under-the-language.md) and revised the ranking in the [overview](/scenarios/overview.md). Rewrote [Rattle](/languages/rattle.md) and corrected [Anthropic's work](/findings/anthropic-verification-work.md) from the repository's own documents, replacing most press sources.
+
 ## 2026-12-20
 * **Creation**: Added [Rattle](/languages/rattle.md), Anthropic's verified Rust-like language, and [Anthropic's work around agent-written code](/findings/anthropic-verification-work.md), which places it after the C compiler, the Bun port and the API rewrite.
-* **Update**: Recorded Rattle as an observed signal in [scenario 5](/scenarios/05-language-under-the-language.md); updated [existing projects](/languages/existing-projects.md), [design trajectory](/languages/design-trajectory.md), [verification bottleneck](/concepts/verification-bottleneck.md) and [open questions](/open-questions.md); added the new sources to [sources](/sources.md).
+* **Update**: Recorded Rattle as an observed signal in scenario 5; updated [existing projects](/languages/existing-projects.md), [design trajectory](/languages/design-trajectory.md), [verification bottleneck](/concepts/verification-bottleneck.md) and [open questions](/open-questions.md); added the new sources to [sources](/sources.md).
 
 ## 2026-11-10
 * **Update**: Converted the knowledge base to an OKF v0.2 bundle: frontmatter on every concept, `sources` with footnote attribution, `index.md` files, this log. Directory overviews moved from `README.md` to `overview.md`.

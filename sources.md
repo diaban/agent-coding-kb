@@ -31,18 +31,9 @@ sources:
 - id: bainbridge-1983
   resource: Lisanne Bainbridge, Ironies of Automation, Automatica 19(6), 1983
   title: Ironies of Automation (Bainbridge, 1983)
-- id: agentlanguages-rattle
-  resource: https://agentlanguages.dev/languages/rattle/
-  title: Rattle (agentlanguages.dev, December 2026)
-- id: superpowerdaily-rattle
-  resource: https://superpowerdaily.com/posts/anthropic-releases-rattle-a-language-for-proving-software-meets-its-requirements
-  title: Anthropic releases Rattle, a language for proving software meets its requirements (Superpower Daily, December 2026)
 - id: cellcog-rattle
   resource: https://cellcog.ai/blog/anthropic-rattle-language/
   title: 'Anthropic''s Rattle: A Language for Proven AI Code (CellCog, December 2026)'
-- id: hackernoon-rattle
-  resource: https://hackernoon.com/rattle-vs-rust-anthropics-new-programming-language-proves-code-correct-down-to-the-x86-bytes
-  title: 'Rattle vs. Rust: Anthropic''s New Programming Language Proves Code Correct Down to the x86 Bytes (HackerNoon, December 2026)'
 - id: anthropic-ccc
   resource: https://www.anthropic.com/engineering/building-c-compiler
   title: Building a C compiler with a team of parallel Claudes (Anthropic, February 2026)
@@ -61,12 +52,30 @@ sources:
 - id: pragmatic-anthropic
   resource: https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in
   title: How Anthropic builds software (The Pragmatic Engineer, November 2026)
-- id: 36kr-rattle
-  resource: https://eu.36kr.com/en/p/4118320614428935
-  title: Anthropic Just Open-Sourced Rattle Programming Language (36Kr, December 2026)
 - id: x-rattle-trending
   resource: https://x.com/i/trending/2133962584076460340
   title: Anthropic Releases Rattle, a Verified Rust-Like Language Down to x86 Bytes (X trending summary, December 2026)
+- id: rattle-readme
+  resource: https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md
+  title: Rattle README (Anthropic, December 2026)
+- id: rattle-threat-model
+  resource: https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md
+  title: Rattle threat model (Anthropic, December 2026)
+- id: rattle-guide
+  resource: https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md
+  title: Rattle guide (Anthropic, December 2026)
+- id: rattle-build
+  resource: https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/README.md
+  title: Rattle compiler README (Anthropic, December 2026)
+- id: rattle-skill
+  resource: https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/skills/rattle/SKILL.md
+  title: Rattle agent skill (Anthropic, December 2026)
+- id: antt-readme
+  resource: https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/README.md
+  title: AnTT README (Anthropic, December 2026)
+- id: antt-mathlib
+  resource: https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/mathlib/README.md
+  title: Mathlib and the Generalized Riemann Hypothesis in AnTT (Anthropic, December 2026)
 ---
 
 # Sources
@@ -82,22 +91,25 @@ sources:
 | `ll-lang` | [ll-lang](https://github.com/Neftedollar/ll-lang), GitHub repository |
 | `alas` | [ALaS](https://github.com/dshills/alas), GitHub repository |
 | `bainbridge-1983` | Lisanne Bainbridge, "Ironies of Automation", *Automatica*, 1983 |
-| `agentlanguages-rattle` | [Rattle (agentlanguages.dev, December 2026)](https://agentlanguages.dev/languages/rattle/) |
-| `superpowerdaily-rattle` | [Anthropic releases Rattle, a language for proving software meets its requirements (Superpower Daily, December 2026)](https://superpowerdaily.com/posts/anthropic-releases-rattle-a-language-for-proving-software-meets-its-requirements) |
 | `cellcog-rattle` | [Anthropic's Rattle: A Language for Proven AI Code (CellCog, December 2026)](https://cellcog.ai/blog/anthropic-rattle-language/) |
-| `hackernoon-rattle` | [Rattle vs. Rust: Anthropic's New Programming Language Proves Code Correct Down to the x86 Bytes (HackerNoon, December 2026)](https://hackernoon.com/rattle-vs-rust-anthropics-new-programming-language-proves-code-correct-down-to-the-x86-bytes) |
 | `anthropic-ccc` | [Building a C compiler with a team of parallel Claudes (Anthropic, February 2026)](https://www.anthropic.com/engineering/building-c-compiler) |
 | `bun-in-rust` | [Rewriting Bun in Rust (Bun, July 2026)](https://bun.com/blog/bun-in-rust) |
 | `willison-bun-rust` | [Simon Willison on the Rust port of Bun in Claude Code (July 2026)](https://simonwillison.net/tags/jarred-sumner) |
 | `register-bun-rust` | [Zig creator calls Bun's Claude Rust rewrite 'unreviewed slop' (The Register, July 2026)](https://www.theregister.com/a/5270743) |
 | `aiweekly-bun-rust` | [Bun Rewrites 960K Lines of Zig to Rust Using Claude (AI Weekly, 2026)](https://aiweekly.co/alerts/bun-rewrites-960k-lines-of-zig-to-rust-using-claude) |
 | `pragmatic-anthropic` | [How Anthropic builds software (The Pragmatic Engineer, November 2026)](https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in) |
-| `36kr-rattle` | [Anthropic Just Open-Sourced Rattle Programming Language (36Kr, December 2026)](https://eu.36kr.com/en/p/4118320614428935) |
 | `x-rattle-trending` | [Anthropic Releases Rattle, a Verified Rust-Like Language Down to x86 Bytes (X trending summary, December 2026)](https://x.com/i/trending/2133962584076460340) |
+| `rattle-readme` | [Rattle README (Anthropic, December 2026)](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md) |
+| `rattle-threat-model` | [Rattle threat model (Anthropic, December 2026)](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md) |
+| `rattle-guide` | [Rattle guide (Anthropic, December 2026)](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md) |
+| `rattle-build` | [Rattle compiler README (Anthropic, December 2026)](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/README.md) |
+| `rattle-skill` | [Rattle agent skill (Anthropic, December 2026)](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/skills/rattle/SKILL.md) |
+| `antt-readme` | [AnTT README (Anthropic, December 2026)](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/README.md) |
+| `antt-mathlib` | [Mathlib and the Generalized Riemann Hypothesis in AnTT (Anthropic, December 2026)](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/mathlib/README.md) |
 
 ## Verification status
 
-No figure in this base has been checked against its source while building it. This is why no note carries a `verified` field: once a figure is checked against its original publication, add `verified: { by: human:<id>, at: <datetime> }` to the note that uses it. Figures added before December 2026 were carried over from the second synthesis document (November 2026); those on Rattle and Anthropic's projects come from press coverage read in December 2026, not from the `anthropics/rattle` repository itself. "Secondary" means the figure was taken from the compilation `agentic-engineering-2026` and not from the original publication.
+Apart from the Rattle and AnTT figures, which Claude read in the repository's documents, no figure in this base has been checked against its source. None has been checked by a person. This is why no note carries a `verified` field: once a figure is checked against its original publication, add `verified: { by: human:<id>, at: <datetime> }` to the note that uses it. Figures added before December 2026 were carried over from the second synthesis document (November 2026); those on Anthropic's earlier projects come from articles read in December 2026. "Secondary" means the figure was taken from the compilation `agentic-engineering-2026` and not from the original publication.
 
 | Figure | Used in | Source | Status |
 | --- | --- | --- | --- |
@@ -116,14 +128,15 @@ No figure in this base has been checked against its source while building it. Th
 | Google: complex migration six times faster than a year earlier | [02-spec-as-language](scenarios/02-spec-as-language.md) | None given | **Unsourced** |
 | Compression gain of 1.25x to 2x | [real-vs-overrated-limits](languages/real-vs-overrated-limits.md) | None | **Unsourced**, inherited from v1 |
 | v1: 15–30% of context wasted, 20–50% gain | [archive/v1](archive/v1.md) | None | **Unsourced**, superseded |
-| Rattle: verified zlib 1.5x faster than libdeflate | [rattle](languages/rattle.md) | `superpowerdaily-rattle`, secondary | Not checked; **preliminary** benchmark per Anthropic |
-| Rattle: debug builds 10x faster than Rust, incremental under 100 ms | [rattle](languages/rattle.md) | `superpowerdaily-rattle`, secondary | **Target**, not a measurement |
-| Rattle: 4 to 6 hours to build the compiler on 12 cores | [rattle](languages/rattle.md) | `agentlanguages-rattle`, secondary | Not checked; read the repository README |
+| Rattle: verified zlib 1.5x faster than libdeflate | [rattle](languages/rattle.md) | `rattle-readme` | Read in the primary source by Claude; vendor's own figure, **preliminary** |
+| Rattle: debug builds 10x faster than Rust, incremental under 100 ms | [rattle](languages/rattle.md) | `rattle-readme` | **Target**, not a measurement |
+| Rattle: 4 to 6 hours to build the compiler on 12 cores | [rattle](languages/rattle.md) | `rattle-build` | Read in the primary source by Claude; vendor's own figure |
 | C compiler: 16 agents, ~2,000 sessions, ~$20,000, 100,000 lines | [anthropic-verification-work](findings/anthropic-verification-work.md) | `anthropic-ccc` | Not checked; primary source |
 | Bun port: 11 days, ~$165,000 at API prices | [anthropic-verification-work](findings/anthropic-verification-work.md) | `register-bun-rust`, secondary | Not checked; compare with `bun-in-rust` |
 | Bun port: 13,044 `unsafe` blocks | [anthropic-verification-work](findings/anthropic-verification-work.md) | `aiweekly-bun-rust`, secondary | Not checked; count it in the Bun repository |
 | Messages API: ~5 months, ~20% of generated code reviewed closely | [anthropic-verification-work](findings/anthropic-verification-work.md) | `pragmatic-anthropic` | Not checked; engineers' own account |
-| AnTT: 1.4 GB proof term for the generalized Riemann hypothesis | [anthropic-verification-work](findings/anthropic-verification-work.md) | `36kr-rattle`, secondary | Not checked; underlying proof not peer-reviewed |
+| AnTT: 1.4 GB proof term for the generalized Riemann hypothesis | [anthropic-verification-work](findings/anthropic-verification-work.md) | `antt-mathlib` | Read in the primary source by Claude; vendor's own figure; underlying proof not peer-reviewed |
+| AnTT: over 230,000 Mathlib theorems translated | [anthropic-verification-work](findings/anthropic-verification-work.md) | `antt-mathlib` | Read in the primary source by Claude; vendor's own figure |
 | Rattle built by three people | [anthropic-verification-work](findings/anthropic-verification-work.md) | `x-rattle-trending`, secondary | Not checked; inferred from a creator's post |
 
 ## Main weakness

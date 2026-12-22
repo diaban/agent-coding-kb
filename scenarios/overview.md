@@ -1,47 +1,52 @@
 ---
 type: Overview
 title: Scenarios
-description: Six competing futures for code and languages, how they combine, and the current bet.
+description: Seven competing futures for code and languages, how they combine, and the current bet.
 tags:
 - scenarios
 status: draft
 generated:
-  by: claude/claude-fable-5-2
-  at: '2026-11-10T19:50:00Z'
+  by: claude/claude-opus-5-6
+  at: '2026-12-22T18:30:00Z'
 ---
 
 # Scenarios
 
-Six possible outcomes of the tension described in [inertia and lock-in](../concepts/inertia-lock-in.md): code is no longer read, yet it is still written in languages made to be read.
+Seven possible outcomes of the tension described in [inertia and lock-in](../concepts/inertia-lock-in.md): code is no longer read, yet it is still written in languages made to be read.
 
-They are **competing branches, not steps on one line**. Some can coexist; some undercut each other. They are ordered here from most to least likely, which is a judgment, not a forecast.
+They are **competing branches, not steps on one line**. Some can coexist; some undercut each other. They are ordered here from most to least likely, which is a judgment, not a forecast. The numbers are fixed names, not ranks.
+
+To see how far each one has moved, open the [signal map](signal-map.md).
 
 | # | Scenario | What it assumes | Signal to watch |
 | --- | --- | --- | --- |
 | 1 | [Lock-in](01-lock-in.md) | Inertia wins | Share of a few languages in generated code |
 | 2 | [The specification becomes the language](02-spec-as-language.md) | Humans move up a level and stop reading code | Teams that version specs and regenerate code |
 | 3 | [All-harness](03-all-harness.md) | Most code becomes disposable | Share of tasks solved by code that is never committed |
+| 5a | [The verified agent language](05a-verified-agent-language.md) | Proofs become cheap enough for agents to write routinely | A verified component runs in production |
 | 4 | [The backlash](04-backlash.md) | Serious incidents trigger audit requirements | Contractual or regulatory clauses requiring human review |
-| 5 | [The language under the language](05-language-under-the-language.md) | A model vendor breaks the data lock-in | A major vendor publishes its own target format |
+| 5b | [The language under the language](05b-language-under-the-language.md) | A model vendor breaks the data lock-in | A vendor publishes a format humans are not meant to read |
 | 6 | [No language at all](06-no-language.md) | Models work reliably outside text | Agents as reliable on non-text representations as on text |
 
 ## How they combine
 
 They distribute by layer:
 
-- **Durable, critical code:** scenarios 1 and 2, with 4 in regulated sectors.
+- **Durable, critical code:** scenarios 1 and 2, with 5a for small critical components and 4 in regulated sectors.
 - **Situational code:** scenario 3.
-- **Scenarios 5 and 6** depend on a decision by the companies that train models, not on market evolution.
+- **Scenarios 5a, 5b and 6** depend largely on a decision by the companies that train models, not on market evolution.
 
 ## Tensions between scenarios
 
-- If 3 wins broadly, 5 loses much of its point: nobody optimizes a language for code that runs once.
-- 4 pushes languages toward more human readability, the opposite of 5 and 6.
+- If 3 wins broadly, 5a and 5b lose much of their point: nobody optimizes a language for code that runs once.
+- 4 pushes languages toward more human readability, the opposite of 5b and 6. It could help 5a if auditors accept proofs.
 - 2 can happen without any new programming language, which makes it compatible with 1.
 
 ## Current bet
 
 Over five years: 1 and 2 dominate, 3 takes the long tail, and the real threshold is 2, because it changes what humans read without requiring a new programming language.
+
+**Revised in December 2026.** Scenario 5 was ranked fifth of six. Its first signal, a language released by a model vendor, appeared about six weeks later with [Rattle](../languages/rattle.md). The scenario was split: 5a moves up to fourth, 5b stays near the bottom. The dates below are unchanged, because one unmaintained research preview shows that such a language can be built, not that it will be adopted.
 
 ## Earlier framing
 

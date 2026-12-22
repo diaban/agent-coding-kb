@@ -48,4 +48,5 @@ Each turn of the loop raises the cost of entry for any new language. A language 
 ## Related
 
 - [Scenario 1: lock-in](../scenarios/01-lock-in.md)
-- [Scenario 5: the language under the language](../scenarios/05-language-under-the-language.md)
+- [Scenario 5a: the verified agent language](../scenarios/05a-verified-agent-language.md)
+- [Scenario 5b: the language under the language](../scenarios/05b-language-under-the-language.md)

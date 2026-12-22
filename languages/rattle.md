@@ -8,87 +8,99 @@ tags:
 - anthropic
 status: draft
 generated:
-  by: claude/claude-opus-5-5
-  at: '2026-12-19T23:15:00Z'
+  by: claude/claude-opus-5-6
+  at: '2026-12-22T18:30:00Z'
 sources:
-- id: agentlanguages-rattle
-  resource: https://agentlanguages.dev/languages/rattle/
-  title: Rattle (agentlanguages.dev, December 2026)
-- id: superpowerdaily-rattle
-  resource: https://superpowerdaily.com/posts/anthropic-releases-rattle-a-language-for-proving-software-meets-its-requirements
-  title: Anthropic releases Rattle, a language for proving software meets its requirements (Superpower Daily, December 2026)
+- id: rattle-readme
+  resource: https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md
+  title: Rattle README (Anthropic, December 2026)
+- id: rattle-threat-model
+  resource: https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md
+  title: Rattle threat model (Anthropic, December 2026)
+- id: rattle-guide
+  resource: https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/GUIDE.md
+  title: Rattle guide (Anthropic, December 2026)
+- id: rattle-build
+  resource: https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/README.md
+  title: Rattle compiler README (Anthropic, December 2026)
+- id: rattle-skill
+  resource: https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/skills/rattle/SKILL.md
+  title: Rattle agent skill (Anthropic, December 2026)
+- id: antt-readme
+  resource: https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/README.md
+  title: AnTT README (Anthropic, December 2026)
 - id: cellcog-rattle
   resource: https://cellcog.ai/blog/anthropic-rattle-language/
   title: 'Anthropic''s Rattle: A Language for Proven AI Code (CellCog, December 2026)'
-- id: hackernoon-rattle
-  resource: https://hackernoon.com/rattle-vs-rust-anthropics-new-programming-language-proves-code-correct-down-to-the-x86-bytes
-  title: 'Rattle vs. Rust: Anthropic''s New Programming Language Proves Code Correct Down to the x86 Bytes (HackerNoon, December 2026)'
 ---
 
 # Rattle: Anthropic's verified Rust-like language
 
 ## Claim
 
-Rattle is the first language published by a model vendor that is designed for code written mostly by agents. It bets entirely on guarantees: contracts proved by a proof assistant, down to the bytes of the executable. It is a research preview, not a production tool.
+Rattle is a language published by a model vendor for a world where agents write most code. It bets on guarantees: contracts proved by a proof assistant, down to the bytes of the executable. It is a research preview, not a production tool.
 
-The primary source, the README of the `anthropics/rattle` repository, has not been read for this note. Everything below comes from secondary write-ups published within two days of the release.
+This note is based on the repository's own documents, read at the commit of 17 December 2026. Nothing was built or run.
 
 ## What it is
 
-- **Released 17 December 2026** under Apache-2.0, as a single commit, without an announcement from Anthropic's accounts.[^agentlanguages-rattle][^cellcog-rattle]
-- **Three components in one repository**: the Rattle compiler and standard library; AnTT, a dependently typed proof assistant in which contracts and proofs are written; and a formal model of x86 processors and Linux processes, written in Lean and AnTT.[^hackernoon-rattle]
-- **Rust syntax and features**: structs, enums, traits, generics, closures, `async`, `unsafe`. Types are linear by default.[^agentlanguages-rattle]
-- **Run-time checks become proof obligations**: integer overflow and out-of-bounds indexing must be ruled out by proof. `#[total]` proves a function terminates without panicking; lock levels on mutexes can prove the absence of deadlock.[^agentlanguages-rattle]
-- **A Rust dialect**: ordinary Rust files get a memory-safety proof, often with no contracts, and can call Rattle code.[^agentlanguages-rattle]
-- **Self-hosted compiler** with an optimizing backend that must prove, step by step, that it preserves the program's meaning down to the x86-64 Linux executable.[^agentlanguages-rattle]
+- **Three components in one repository**: the Rattle language; AnTT, a proof assistant designed for projects made mostly of agent-authored code;[^antt-readme] and a formal model of x86 processors and Linux processes, in Lean and AnTT.[^rattle-readme]
+- **Stated purpose**: Anthropic calls formal verification critical "when LLMs write most code", and expects smarter models to help mechanize the proofs.[^rattle-readme]
+- **Run-time checks become proof obligations**: overflow and out-of-bounds indexing must be ruled out by proof. Types are linear by default.[^rattle-guide]
+- **Optional stronger properties**: `#[never_panics]`, `#[total]` (terminates, no panic, no IO), and lock levels that rule out deadlock.[^rattle-guide]
+- **A Rust dialect**: ordinary Rust gets a memory-safety proof, often without manual effort. In this dialect overflows still panic at run time.[^rattle-build][^rattle-guide]
+- **Self-hosted compiler** whose optimizing backend is proved to preserve the program's meaning.[^rattle-readme]
 
 ## What is proven and what is assumed
 
 | Proven | Assumed or trusted |
 | --- | --- |
-| Contracts and proofs, checked by AnTT | The front end, from source to the intermediate representation (MIR); the source language has no formal semantics |
-| Meaning preserved by the backend down to the binary | AnTT itself, which is unverified and built with the Rust toolchain |
-| Memory safety of code in the Rust dialect | The x86 and Linux models: their match with real hardware is tested, not proved |
-| Termination, when requested | Contracts of C functions, taken as axioms |
+| No undefined behavior, for any input and thread schedule | The front end, from source to MIR; it silently miscompiles some programs |
+| `main`'s contract, including no panic when stated | AnTT, whose kernel no person has read line by line |
+| Termination, when the program is total | The x86 and Linux models: tested, not proved to match real systems |
+| Meaning preserved by the backend, for programs without foreign code | Contracts of foreign functions, taken as axioms |
 
-Stack and heap overflow cannot be ruled out yet, and liveness, timing and side channels are out of scope. Both Rattle and AnTT have known holes, and the project asks not to be used in production. It is not maintained and accepts no contributions.[^superpowerdaily-rattle]
+All of this is from the threat model.[^rattle-threat-model] A verified program can still abort by exhausting stack or heap, and nothing is claimed about time, memory use or side channels. The project has known holes, asks not to be used in production, is not maintained and accepts no contributions.[^rattle-readme]
 
 ## How agents use it
 
-- The repository ships two Agent Skills, one for Rattle and one for AnTT, and an `AGENTS.md` that points agents to the right one.[^agentlanguages-rattle]
-- The intended loop: write the specification, code and contracts; run the incremental checker after each edit; close the open goals one at a time. The skill expects twenty or more runs.[^agentlanguages-rattle]
-- **The skill forbids weakening a contract or adding an axiom to make a proof pass**, unless the user asks.[^agentlanguages-rattle]
-- Routine proofs are discharged by the compiler; open goals are printed with the facts known at that point.[^agentlanguages-rattle]
+- The repository ships two skills, one for Rattle and one for AnTT.[^rattle-readme]
+- The loop: write the specification, code and contracts; run the checker after each edit; close open goals one at a time, expecting twenty runs or more. A small crate takes seconds.[^rattle-skill]
+- **A caller never sees a function's body, only its contract.** If a goal cannot be proved, the callee's `ensures` has to be strengthened.[^rattle-skill]
+- **Two kinds of protection against shortcuts.** By design, proofs cannot contain holes or add their own axioms.[^rattle-threat-model] Weakening a contract is only forbidden by an instruction in the skill,[^rattle-skill] so contract changes still need review.
 
 ## How it maps to this base
 
 | Note | What Rattle does with it |
 | --- | --- |
-| [Design trajectory](design-trajectory.md), step 2 | Proven contracts in a systems language. No effect system is described. |
-| [Verification bottleneck](../concepts/verification-bottleneck.md) | Its threat model: a reviewer reads only contracts and specifications, AnTT checks the rest.[^agentlanguages-rattle] |
+| [Design trajectory](design-trajectory.md), step 2 | Proven contracts. Effects are partly covered: contracts can state system calls, panics and termination, each through its own mechanism. Unifying them in an effect system is an open question.[^rattle-readme] |
+| [Design trajectory](design-trajectory.md), step 4 | A function-level version of verified summaries: callers reason on contracts, not bodies. |
+| [Verification bottleneck](../concepts/verification-bottleneck.md) | Its aim: trust a program without reading its proofs. Contracts and specifications still have to be reviewed.[^rattle-threat-model] |
 | [Scenario 2](../scenarios/02-spec-as-language.md) | A formal version of it: what humans read is the contract. |
-| [Goodhart's law](../concepts/goodharts-law.md) | Addressed in the skill: no weakening of contracts, no axioms. |
-| [Producer-verifier separation](../concepts/producer-verifier-separation.md) | The agent writes, AnTT judges, with no run-time fallback. |
-| [Cold start](cold-start.md) | The strict-profile route: start from Rust, which models know well. |
-| [Scenario 5](../scenarios/05-language-under-the-language.md) | Its main signal is observed, in an unexpected form: a readable language, not a hidden representation. |
-| [Real vs overrated limits](real-vs-overrated-limits.md) | Nothing about token density: it confirms the reversal of [v1](../archive/v1.md). |
+| [Goodhart's law](../concepts/goodharts-law.md) | The proof cannot be gamed, but the contract can be too weak. |
+| [Cold start](cold-start.md) | Starts from Rust, which models know well. |
+| [Scenario 5a](../scenarios/05a-verified-agent-language.md) | Its first signal. |
+| [Real vs overrated limits](real-vs-overrated-limits.md) | Token density is not among its goals. That is consistent with the reversal of [v1](../archive/v1.md), but does not test it. |
 
 ## Objections
 
-- **Proofs only cover what the specification says.** A developer who reported parser bugs two days after release pointed out that nothing proves a specification says what its authors meant.[^cellcog-rattle] This is the weak point of [scenario 2](../scenarios/02-spec-as-language.md), applied to formal methods.
-- **Can humans read the contracts?** The threat model rests on a human reading contracts, yet Anthropic lists their readability as an open question.[^cellcog-rattle]
-- **Unverified front end.** The step from source to MIR is trusted, and it reportedly miscompiles some programs.[^agentlanguages-rattle]
-- **Performance and speed claims are preliminary or targets.** The verified zlib is reported 1.5 times faster than libdeflate on a preliminary benchmark; debug builds ten times faster than Rust and incremental builds under 100 ms are goals, not measurements.[^superpowerdaily-rattle]
-- **Hard to try.** x86-64 Linux only, Bazel build, four to six hours to build the compiler from source on 12 cores.[^agentlanguages-rattle]
+- **Proofs only cover what the specification says.** The threat model lists contracts that say less than they appear to.[^rattle-threat-model] An outside developer made the same point about intent.[^cellcog-rattle]
+- **Can humans read the contracts?** Anthropic lists contract legibility as an open question.[^rattle-readme]
+- **Speed claims are preliminary or targets.** The verified zlib decompresses about 1.5 times as fast as libdeflate on a preliminary benchmark. Debug builds ten times faster than Rust and under 100 ms from edit to binary are goals.[^rattle-readme]
+- **Hard to try.** x86-64 Linux only; four to six hours to bootstrap on 12 cores with 32 GiB of memory.[^rattle-build]
+- **No evidence of adoption.** Building a language and getting it used are different problems.
 
 ## Related
 
-- [Anthropic's work around agent-written code](../findings/anthropic-verification-work.md): the projects that preceded Rattle
+- [Anthropic's work around agent-written code](../findings/anthropic-verification-work.md)
+- [Signal map](../scenarios/signal-map.md)
 - [Existing projects](existing-projects.md)
 - [Constrained decoding](../concepts/constrained-decoding.md): syntactic validity versus proven semantics
-- [Open questions](../open-questions.md)
 
-[^agentlanguages-rattle]: Rattle (agentlanguages.dev, December 2026)
+[^rattle-readme]: Rattle README (Anthropic, December 2026)
+[^rattle-threat-model]: Rattle threat model (Anthropic, December 2026)
+[^rattle-guide]: Rattle guide (Anthropic, December 2026)
+[^rattle-build]: Rattle compiler README (Anthropic, December 2026)
+[^rattle-skill]: Rattle agent skill (Anthropic, December 2026)
+[^antt-readme]: AnTT README (Anthropic, December 2026)
 [^cellcog-rattle]: Anthropic's Rattle: A Language for Proven AI Code (CellCog, December 2026)
-[^hackernoon-rattle]: Rattle vs. Rust: Anthropic's New Programming Language Proves Code Correct Down to the x86 Bytes (HackerNoon, December 2026)
-[^superpowerdaily-rattle]: Anthropic releases Rattle, a language for proving software meets its requirements (Superpower Daily, December 2026)

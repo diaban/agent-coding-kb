@@ -8,8 +8,8 @@ tags:
 - case-study
 status: draft
 generated:
-  by: claude/claude-opus-5-5
-  at: '2026-12-19T23:15:00Z'
+  by: claude/claude-opus-5-6
+  at: '2026-12-22T18:30:00Z'
 stale_after: '2027-06-19T00:00:00Z'
 sources:
 - id: anthropic-ccc
@@ -30,15 +30,18 @@ sources:
 - id: pragmatic-anthropic
   resource: https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in
   title: How Anthropic builds software (The Pragmatic Engineer, November 2026)
-- id: 36kr-rattle
-  resource: https://eu.36kr.com/en/p/4118320614428935
-  title: Anthropic Just Open-Sourced Rattle Programming Language (36Kr, December 2026)
 - id: x-rattle-trending
   resource: https://x.com/i/trending/2133962584076460340
   title: Anthropic Releases Rattle, a Verified Rust-Like Language Down to x86 Bytes (X trending summary, December 2026)
-- id: agentlanguages-rattle
-  resource: https://agentlanguages.dev/languages/rattle/
-  title: Rattle (agentlanguages.dev, December 2026)
+- id: rattle-readme
+  resource: https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md
+  title: Rattle README (Anthropic, December 2026)
+- id: antt-readme
+  resource: https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/README.md
+  title: AnTT README (Anthropic, December 2026)
+- id: antt-mathlib
+  resource: https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/mathlib/README.md
+  title: Mathlib and the Generalized Riemann Hypothesis in AnTT (Anthropic, December 2026)
 ---
 
 # Anthropic's work around agent-written code
@@ -56,12 +59,12 @@ The second sentence is an inference from public material, not something Anthropi
 | Feb 2026 | **Claude's C Compiler**: 16 agents, nearly 2,000 sessions, about $20,000 of API use, a 100,000-line compiler that builds Linux 6.9 on three architectures[^anthropic-ccc] | GCC as an oracle: files compiled by GCC and by the new compiler were mixed, so a working kernel located the faulty files[^anthropic-ccc] |
 | May–Jul 2026 | **Bun ported from Zig to Rust** by its creator, now an Anthropic employee, mostly with a pre-release Claude model[^bun-in-rust]; 11 days, about $165,000 at API prices[^register-bun-rust] | Bun's TypeScript test suite served as a conformance suite[^willison-bun-rust]; the port reportedly kept 13,044 `unsafe` blocks (secondary figure)[^aiweekly-bun-rust] |
 | 2026 (reported Nov) | **Messages API rewritten from Python to Rust** in about five months by engineers new to Rust | Shadowing: the Rust service ran beside the Python one until responses matched. Engineers looked closely at only about 20% of the generated code.[^pragmatic-anthropic] |
-| Dec 2026 | **Rattle, AnTT and an x86/Linux model** released together[^agentlanguages-rattle] | Machine-checked proofs, down to the executable |
+| Dec 2026 | **Rattle, AnTT and an x86/Linux model** released together[^rattle-readme] | Machine-checked proofs, down to the executable |
 
 Three facts point to a larger program behind Rattle:
 
-- **Scale of the release.** One commit contained a self-hosted verified compiler, a new proof assistant and a model of x86 and Linux that boots Linux on four cores.[^agentlanguages-rattle]
-- **AnTT is used beyond Rattle.** The team translated a Lean proof of the generalized Riemann hypothesis, produced by a former colleague with Claude's help, into a 1.4 GB AnTT proof term and checked it. That proof has not been peer-reviewed.[^36kr-rattle]
+- **Scale of the release.** The repository holds a self-hosted compiler with a verified backend, a new proof assistant, and a model of x86 that boots Linux on four processors.[^rattle-readme]
+- **AnTT is used beyond Rattle.** It holds a translation of nearly all of Lean's Mathlib, over 230,000 theorems, and an existing Lean proof of the Generalized Riemann Hypothesis, translated into 1.4 GB of proof terms.[^antt-mathlib] That proof has not been peer-reviewed.[^rattle-readme] AnTT is described as designed for large projects of mostly agent-authored code.[^antt-readme]
 - **The motivation matches the earlier projects.** Every rewrite above hit the limit of oracle-based checking: an oracle only exists when an older implementation does.
 
 ## Objections
@@ -76,14 +79,15 @@ Three facts point to a larger program behind Rattle:
 - [Rattle](../languages/rattle.md)
 - [Automated checks take over](automated-checks.md): oracles and test suites as acceptance criteria
 - [Compilers](../precedents/compilers.md): the C compiler as a test of the analogy
-- [Scenario 5: the language under the language](../scenarios/05-language-under-the-language.md)
+- [Scenario 5a: the verified agent language](../scenarios/05a-verified-agent-language.md)
 
 [^anthropic-ccc]: Building a C compiler with a team of parallel Claudes (Anthropic, February 2026)
 [^bun-in-rust]: Rewriting Bun in Rust (Bun, July 2026)
-[^register-bun-rust]: Zig creator calls Bun's Claude Rust rewrite 'unreviewed slop' (The Register, July 2026)
 [^willison-bun-rust]: Simon Willison on the Rust port of Bun in Claude Code (July 2026)
+[^register-bun-rust]: Zig creator calls Bun's Claude Rust rewrite 'unreviewed slop' (The Register, July 2026)
 [^aiweekly-bun-rust]: Bun Rewrites 960K Lines of Zig to Rust Using Claude (AI Weekly, 2026)
 [^pragmatic-anthropic]: How Anthropic builds software (The Pragmatic Engineer, November 2026)
-[^agentlanguages-rattle]: Rattle (agentlanguages.dev, December 2026)
-[^36kr-rattle]: Anthropic Just Open-Sourced Rattle Programming Language (36Kr, December 2026)
 [^x-rattle-trending]: Anthropic Releases Rattle, a Verified Rust-Like Language Down to x86 Bytes (X trending summary, December 2026)
+[^rattle-readme]: Rattle README (Anthropic, December 2026)
+[^antt-readme]: AnTT README (Anthropic, December 2026)
+[^antt-mathlib]: Mathlib and the Generalized Riemann Hypothesis in AnTT (Anthropic, December 2026)

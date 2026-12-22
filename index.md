@@ -41,12 +41,14 @@ okf_version: "0.2"
 # Scenarios
 
 * [Scenarios](scenarios/) - index of this directory
-* [Scenarios](scenarios/overview.md) - Six competing futures for code and languages, how they combine, and the current bet.
+* [Scenarios](scenarios/overview.md) - Seven competing futures for code and languages, how they combine, and the current bet.
+* [Signal map](scenarios/signal-map.md) - How far each scenario has moved: one graph of causes and consequences, and one table of signals.
 * [Scenario 1: lock-in](scenarios/01-lock-in.md) - Dominant languages are hardened, not replaced, and niche languages decline.
 * [Scenario 2: the specification becomes the language](scenarios/02-spec-as-language.md) - Specifications and tests become what humans read; code is regenerated.
 * [Scenario 3: all-harness](scenarios/03-all-harness.md) - Most code becomes disposable under an agent harness; software splits into two layers.
 * [Scenario 4: the backlash](scenarios/04-backlash.md) - Incidents trigger audit requirements and human readability becomes mandatory again.
-* [Scenario 5: the language under the language](scenarios/05-language-under-the-language.md) - An agent language takes hold as an intermediate representation humans never see.
+* [Scenario 5a: the verified agent language](scenarios/05a-verified-agent-language.md) - A readable language with machine-checked contracts, written by agents and reviewed by humans through its contracts.
+* [Scenario 5b: the language under the language](scenarios/05b-language-under-the-language.md) - An agent language takes hold as an intermediate representation humans never see.
 * [Scenario 6: no language at all](scenarios/06-no-language.md) - The programming language disappears: non-text output, or the model runs the task itself.
 
 # Languages

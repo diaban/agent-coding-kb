@@ -58,7 +58,8 @@ Projects building languages for agents mostly put forward reliability, not compa
 
 ## Related
 
-- [Scenario 5: the language under the language](../scenarios/05-language-under-the-language.md)
+- [Scenario 5a: the verified agent language](../scenarios/05a-verified-agent-language.md)
+- [Scenario 5b: the language under the language](../scenarios/05b-language-under-the-language.md)
 - [Design trajectory](design-trajectory.md)
 - [Rattle](rattle.md)
 
