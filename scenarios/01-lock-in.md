@@ -36,9 +36,9 @@ It weakens when those gains stall, most likely at the [review ceiling](../concep
 Two cautions:
 
 - **Expectations and results can diverge.** Belief in future gains can hold the lock after real gains have stalled, and then make the shift more abrupt.
-- **The lock can absorb its challengers.** If verification arrives as an extension of Rust or TypeScript, the ceiling lifts and the lock survives.
+- **The lock can absorb its challengers.** If verification arrives as an extension of Rust or TypeScript, the ceiling lifts and the lock survives. A first case exists: see [scenario 7](07-retrofitted-proofs.md).
 
-This is a reasoned argument. No source in this base measures the trend.
+This is a reasoned argument. One study measures a small gain at one point in time, not a trend. See [pressures and barriers](../findings/pressures-and-barriers.md).
 
 ## Signals to watch
 

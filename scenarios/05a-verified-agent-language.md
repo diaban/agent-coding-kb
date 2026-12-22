@@ -44,6 +44,7 @@ State of these signals: [signal map](signal-map.md). The last three would sugges
 
 ## Objections
 
+- **Proofs may not need a new language.** Google DeepMind proved properties of existing Rust code. See [scenario 7](07-retrofitted-proofs.md).
 - **Building is not adoption.** Agents may cut the cost of building a language, but ecosystems, trust and teams move at human speed.
 - A strict profile of an existing language may get most of the benefit at a fraction of the cost, which favours [scenario 1](01-lock-in.md).
 - Proofs only cover what the contract says. See [Goodhart's law](../concepts/goodharts-law.md).

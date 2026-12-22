@@ -20,9 +20,9 @@ As long as a human has to review code during development, productivity gains fro
 
 ## Why there is a ceiling
 
-This is Amdahl's law applied to a team. If review takes a fraction *r* of the cycle, making everything else instant cannot speed the cycle up more than 1/*r* times. With review at 25% of the cycle, the limit is 4 times, however good the agent. The 25% is an illustration, not a measurement.
+This is Amdahl's law applied to a team. If review takes a fraction *r* of the cycle, making everything else instant cannot speed the cycle up more than 1/*r* times. With review at 25% of the cycle, the limit is 4 times, however good the agent. The 25% is an illustration. The ceiling itself has been measured: in 655 firms, agents raised coding productivity by an estimated 73.7% but resolved issues by only 13.7%. See [pressures and barriers](../findings/pressures-and-barriers.md).
 
-Investors and managers who expect productivity gains therefore push against review itself. That pressure is a hypothesis here: no source in this base measures it.
+Investors and managers who expect productivity gains therefore push against review itself. A survey documents their impatience about AI returns in general. Its link to code review is an inference.
 
 ## What a deterministic checker changes
 
@@ -35,7 +35,7 @@ This answers the main break in the [compiler analogy](../precedents/compilers.md
 | Need | Why a proof of the code is not enough |
 | --- | --- |
 | Declared and bounded effects | The artifact must not do more than the spec allows, not only do what it asks |
-| A check of the spec itself | A weak spec is easy to satisfy. Deliberately breaking the code shows whether the spec notices |
+| A check of the spec itself | A weak spec is easy to satisfy. Deliberately breaking the code shows whether the spec notices. DeepMind did this for [libsignal](../scenarios/07-retrofitted-proofs.md) |
 | A readable difference between two specs | It becomes the thing humans review |
 | Proof tied to the exact artifact | Otherwise the proof may be about another version |
 | Modular, incremental checks | A check that takes hours is a new ceiling |
@@ -51,6 +51,7 @@ This answers the main break in the [compiler analogy](../precedents/compilers.md
 
 ## Related
 
+- [Scenario 7: retrofitted proofs](../scenarios/07-retrofitted-proofs.md) and [scenario 8: statistical trust](../scenarios/08-statistical-trust.md): two ways through the ceiling
 - [Verification bottleneck](verification-bottleneck.md)
 - [Scenario 2: the specification becomes the language](../scenarios/02-spec-as-language.md)
 - [Scenario 5a: the verified agent language](../scenarios/05a-verified-agent-language.md)

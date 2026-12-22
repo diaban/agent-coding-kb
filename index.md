@@ -15,6 +15,7 @@ okf_version: "0.2"
 * [Anthropic's work around agent-written code](findings/anthropic-verification-work.md) - Rattle follows a year of Anthropic projects where agents rewrote large systems and were checked by oracles, then by proofs.
 * [Automated checks are taking over from review](findings/automated-checks.md) - Automated checks are replacing line-by-line human review.
 * [Human review no longer keeps up](findings/review-bottleneck.md) - Human review capacity no longer keeps up with generated code.
+* [Pressures and barriers](findings/pressures-and-barriers.md) - What pushes software away from human review, what holds it back, and how well each force is documented.
 
 # Concepts
 
@@ -42,7 +43,7 @@ okf_version: "0.2"
 # Scenarios
 
 * [Scenarios](scenarios/) - index of this directory
-* [Scenarios](scenarios/overview.md) - Seven competing futures for code and languages, how they combine, and the current bet.
+* [Scenarios](scenarios/overview.md) - Nine competing futures for code and languages, how they combine, and the current bet.
 * [Signal map](scenarios/signal-map.md) - How far each scenario has moved: one graph of causes and consequences, and one table of signals.
 * [Scenario 1: lock-in](scenarios/01-lock-in.md) - Dominant languages are hardened, not replaced, and niche languages decline.
 * [Scenario 2: the specification becomes the language](scenarios/02-spec-as-language.md) - Specifications and tests become what humans read; code is regenerated.
@@ -51,6 +52,8 @@ okf_version: "0.2"
 * [Scenario 5a: the verified agent language](scenarios/05a-verified-agent-language.md) - A readable language with machine-checked contracts, written by agents and reviewed by humans through its contracts.
 * [Scenario 5b: the language under the language](scenarios/05b-language-under-the-language.md) - An agent language takes hold as an intermediate representation humans never see.
 * [Scenario 6: no language at all](scenarios/06-no-language.md) - The programming language disappears: non-text output, or the model runs the task itself.
+* [Scenario 7: retrofitted proofs](scenarios/07-retrofitted-proofs.md) - Agents prove existing code correct in existing languages, so no new language is needed.
+* [Scenario 8: statistical trust](scenarios/08-statistical-trust.md) - Teams stop reviewing code and accept a measured error rate, managed with AI review, gradual rollout and insurance.
 
 # Languages
 

@@ -44,6 +44,7 @@ The volume of generated code has grown while human review capacity stayed roughl
 
 ## Related
 
+- [Pressures and barriers](pressures-and-barriers.md): a study of 655 firms that measures this bottleneck
 - [AI-authored code](ai-authored-code.md)
 - [Automated checks take over](automated-checks.md)
 - [Verification bottleneck](../concepts/verification-bottleneck.md)

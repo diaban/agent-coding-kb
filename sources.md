@@ -76,6 +76,30 @@ sources:
 - id: antt-mathlib
   resource: https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/mathlib/README.md
   title: Mathlib and the Generalized Riemann Hypothesis in AnTT (Anthropic, December 2026)
+- id: chen-stratton-2026
+  resource: https://fion.ac/jellyfish.pdf
+  title: 'Artificial Intelligence in the Firm: Bottlenecks in Software Production (Chen and Stratton, Harvard, version of 16 December 2026)'
+- id: teneo-vision-2026
+  resource: https://www.teneo.com/vision2026/scaling-ai-for-success/
+  title: Vision 2026 CEO and Investor Outlook Survey (Teneo, late 2025)
+- id: rand-hardening-2026
+  resource: https://www.rand.org/content/dam/rand/pubs/perspectives/PEA4900/PEA4957-1/RAND_PEA4957-1.pdf
+  title: Hardening Critical Infrastructure Software in an Era of Rapid AI Advancement (RAND, 2026)
+- id: aisigil-liability
+  resource: https://aisigil.com/ai-liability/
+  title: 'AI Liability in 2026: Who Pays, and on What Evidence (AISigil, October 2026)'
+- id: stepto-insurance
+  resource: https://stepto.net/blog/ai-insurance-exclusions-software-liability-tech-eo-2026
+  title: AI Insurance Exclusions and Software Liability (Stepto, October 2026)
+- id: techrepublic-tokens
+  resource: https://www.techrepublic.com/article/news-ai-agent-cloud-costs/
+  title: AI Agent Cloud Costs Are Making Enterprise Budgets Harder to Predict (TechRepublic, December 2026)
+- id: vericoding-2025
+  resource: https://arxiv.org/pdf/2509.22908
+  title: 'A benchmark for vericoding: formally verified program synthesis (Bursuc et al., 2025)'
+- id: alphaproof-code
+  resource: https://google-deepmind.github.io/code-verification/
+  title: 'AlphaProof Code: Verifying Signal''s Security at the Machine-Code Level (Google DeepMind, November 2026)'
 ---
 
 # Sources
@@ -106,10 +130,18 @@ sources:
 | `rattle-skill` | [Rattle agent skill (Anthropic, December 2026)](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/skills/rattle/SKILL.md) |
 | `antt-readme` | [AnTT README (Anthropic, December 2026)](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/README.md) |
 | `antt-mathlib` | [Mathlib and the Generalized Riemann Hypothesis in AnTT (Anthropic, December 2026)](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/antt/mathlib/README.md) |
+| `chen-stratton-2026` | [Artificial Intelligence in the Firm: Bottlenecks in Software Production (Chen and Stratton, Harvard, version of 16 December 2026)](https://fion.ac/jellyfish.pdf) |
+| `teneo-vision-2026` | [Vision 2026 CEO and Investor Outlook Survey (Teneo, late 2025)](https://www.teneo.com/vision2026/scaling-ai-for-success/) |
+| `rand-hardening-2026` | [Hardening Critical Infrastructure Software in an Era of Rapid AI Advancement (RAND, 2026)](https://www.rand.org/content/dam/rand/pubs/perspectives/PEA4900/PEA4957-1/RAND_PEA4957-1.pdf) |
+| `aisigil-liability` | [AI Liability in 2026: Who Pays, and on What Evidence (AISigil, October 2026)](https://aisigil.com/ai-liability/) |
+| `stepto-insurance` | [AI Insurance Exclusions and Software Liability (Stepto, October 2026)](https://stepto.net/blog/ai-insurance-exclusions-software-liability-tech-eo-2026) |
+| `techrepublic-tokens` | [AI Agent Cloud Costs Are Making Enterprise Budgets Harder to Predict (TechRepublic, December 2026)](https://www.techrepublic.com/article/news-ai-agent-cloud-costs/) |
+| `vericoding-2025` | [A benchmark for vericoding: formally verified program synthesis (Bursuc et al., 2025)](https://arxiv.org/pdf/2509.22908) |
+| `alphaproof-code` | [AlphaProof Code: Verifying Signal's Security at the Machine-Code Level (Google DeepMind, November 2026)](https://google-deepmind.github.io/code-verification/) |
 
 ## Verification status
 
-Apart from the Rattle and AnTT figures, which Claude read in the repository's documents, no figure in this base has been checked against its source. None has been checked by a person. This is why no note carries a `verified` field: once a figure is checked against its original publication, add `verified: { by: human:<id>, at: <datetime> }` to the note that uses it. Figures added before December 2026 were carried over from the second synthesis document (November 2026); those on Anthropic's earlier projects come from articles read in December 2026. "Secondary" means the figure was taken from the compilation `agentic-engineering-2026` and not from the original publication.
+Apart from the figures marked as read in the primary source by Claude, no figure in this base has been checked against its source. None has been checked by a person. This is why no note carries a `verified` field: once a figure is checked against its original publication, add `verified: { by: human:<id>, at: <datetime> }` to the note that uses it. Figures added before December 2026 were carried over from the second synthesis document (November 2026); those on Anthropic's earlier projects come from articles read in December 2026. "Secondary" means the figure was taken from the compilation `agentic-engineering-2026` and not from the original publication.
 
 | Figure | Used in | Source | Status |
 | --- | --- | --- | --- |
@@ -138,6 +170,16 @@ Apart from the Rattle and AnTT figures, which Claude read in the repository's do
 | AnTT: 1.4 GB proof term for the generalized Riemann hypothesis | [anthropic-verification-work](findings/anthropic-verification-work.md) | `antt-mathlib` | Read in the primary source by Claude; vendor's own figure; underlying proof not peer-reviewed |
 | AnTT: over 230,000 Mathlib theorems translated | [anthropic-verification-work](findings/anthropic-verification-work.md) | `antt-mathlib` | Read in the primary source by Claude; vendor's own figure |
 | Rattle built by three people | [anthropic-verification-work](findings/anthropic-verification-work.md) | `x-rattle-trending`, secondary | Not checked; inferred from a creator's post |
+| Harvard: coding +73.7%, review time +56.1%, issues +13.7% | [pressures-and-barriers](findings/pressures-and-barriers.md) | `chen-stratton-2026` | Read in the primary source by Claude; working paper, press articles cite older versions |
+| Harvard: output +57.8% or up to +341.4% by 2031 | [pressures-and-barriers](findings/pressures-and-barriers.md) | `chen-stratton-2026` | Read in the primary source by Claude; **simulation** |
+| Harvard: AI review in 79.1% of firms, on 10.8% of pull requests | [pressures-and-barriers](findings/pressures-and-barriers.md) | `chen-stratton-2026` | Read in the primary source by Claude |
+| Teneo: 53% of investors, 16% of large-company CEOs, six months | [pressures-and-barriers](findings/pressures-and-barriers.md) | `teneo-vision-2026` | Read in search extracts of the primary source |
+| RAND: flaws found faster than fixed | [pressures-and-barriers](findings/pressures-and-barriers.md) | `rand-hardening-2026` | Read in search extracts of the primary source |
+| EU product liability for software | [pressures-and-barriers](findings/pressures-and-barriers.md) | `aisigil-liability` | Secondary; check the directive (EU) 2024/2853 |
+| Insurance exclusions and 10% sublimits | [pressures-and-barriers](findings/pressures-and-barriers.md) | `stepto-insurance` | Secondary, read in search extracts; not checked |
+| Token use varies up to 30 times | [pressures-and-barriers](findings/pressures-and-barriers.md) | `techrepublic-tokens` | Secondary, read in search extracts; find the Microsoft Research study |
+| Dafny proofs: 68% to 96% in about a year | [signal-map](scenarios/signal-map.md) | `vericoding-2025` | Read in search extracts of the primary source; one version says 97% |
+| libsignal: 6 million lines of proof, 20,000 of specification | [07-retrofitted-proofs](scenarios/07-retrofitted-proofs.md) | `alphaproof-code` | Read in the primary source by Claude, first part of the page only; vendor's own figure |
 
 ## Main weakness
 

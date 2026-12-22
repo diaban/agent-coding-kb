@@ -32,7 +32,7 @@ Two positions structure the notes:
 | [findings/](findings/index.md) | What the numbers say today: share of AI-written code, the review bottleneck, the shift to automated checks |
 | [concepts/](concepts/index.md) | The ideas the argument rests on |
 | [precedents/](precedents/overview.md) | Industries that automated production before software did |
-| [scenarios/](scenarios/overview.md) | Seven possible futures, with a [signal map](scenarios/signal-map.md) showing how far each has moved |
+| [scenarios/](scenarios/overview.md) | Nine possible futures, with a [signal map](scenarios/signal-map.md) showing how far each has moved |
 | [languages/](languages/index.md) | What actually limits agents in current languages, existing projects, the cold-start problem |
 | [open-questions.md](open-questions.md) | What this base does not answer |
 | [sources.md](sources.md) | Every figure, its source, and whether it has been checked |

@@ -1,6 +1,8 @@
 # Bundle Update Log
 
 ## 2026-12-22
+* **Creation**: Added [pressures and barriers](/findings/pressures-and-barriers.md), [scenario 7](/scenarios/07-retrofitted-proofs.md) and [scenario 8](/scenarios/08-statistical-trust.md), after a web search.
+* **Update**: Reassessed five signals, added six, and revised the ranking in the [overview](/scenarios/overview.md).
 * **Update**: Made [scenario 1](/scenarios/01-lock-in.md) conditional on continued productivity gains, with signal 1.4 and two links in the [signal map](/scenarios/signal-map.md).
 * **Creation**: Added [the review ceiling](/concepts/review-ceiling.md), and the productivity pressure and signal 2.4 to the [signal map](/scenarios/signal-map.md).
 * **Creation**: Added the [signal map](/scenarios/signal-map.md) and [scenario 5a](/scenarios/05a-verified-agent-language.md).
