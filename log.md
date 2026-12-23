@@ -1,5 +1,9 @@
 # Bundle Update Log
 
+## 2026-12-23
+* **Creation**: Published the [first report](/reports/2026-12-23.md).
+* **Update**: Assessed eight new signals and regraded one in the [signal map](/scenarios/signal-map.md), revised three [forecasts](/observatory/forecasts.md) and added three, and moved scenario 8 ahead of 2.
+
 ## 2026-12-22
 * **Creation**: Turned the base into an observatory: [method](/observatory/method.md), [observations](/observatory/observations.md), [forecasts](/observatory/forecasts.md) and a [report template](/reports/template.md).
 * **Creation**: Added [pressures and barriers](/findings/pressures-and-barriers.md), [scenario 7](/scenarios/07-retrofitted-proofs.md) and [scenario 8](/scenarios/08-statistical-trust.md), after a web search.

@@ -8,7 +8,7 @@ tags:
 status: draft
 generated:
   by: claude/claude-opus-5-6
-  at: '2026-12-22T19:30:00Z'
+  at: '2026-12-23T03:15:00Z'
 stale_after: '2027-03-22T00:00:00Z'
 sources:
 - id: vericoding-2025
@@ -18,7 +18,7 @@ sources:
 
 # Signal map
 
-As of 22 December 2026, scenarios 2, 5a and 7 have confirmed signals, 1, 4 and 8 have partial ones, and nothing has been assessed for 3, 5b and 6.
+As of 23 December 2026, scenarios 2, 5a and 7 have confirmed signals, 1, 4 and 8 have partial ones, and nothing was observed for 3, 5b and 6. The [first report](../reports/2026-12-23.md) explains each change.
 
 ## The map
 
@@ -29,15 +29,15 @@ flowchart TB
   F4(["AI finds flaws faster than they are fixed"])
   F5(["Liability and insurers"])
   F1(["Models know popular languages best"])
-  S1["<b>1 Lock-in</b><br/>◐ ? ? ◐"]
-  S8["<b>8 Statistical trust</b><br/>◐ ? ○"]
-  S7["<b>7 Retrofitted proofs</b><br/>● ? ?"]
-  S2["<b>2 Spec as language</b><br/>● ● ? ◐"]
-  S3["<b>3 All-harness</b><br/>? ?"]
+  S1["<b>1 Lock-in</b><br/>◐ ◐ ? ◐"]
+  S8["<b>8 Statistical trust</b><br/>◐ ◐ ○"]
+  S7["<b>7 Retrofitted proofs</b><br/>● ○ ◐"]
+  S2["<b>2 Spec as language</b><br/>◐ ● ○ ◐"]
+  S3["<b>3 All-harness</b><br/>○ ?"]
   S5A["<b>5a Verified agent language</b><br/>● ○ ○ ◐"]
   S4["<b>4 Backlash</b><br/>◐ ◐"]
-  S5B["<b>5b Language under the language</b><br/>?"]
-  S6["<b>6 No language</b><br/>?"]
+  S5B["<b>5b Language under the language</b><br/>○"]
+  S6["<b>6 No language</b><br/>○"]
   F0 --> F2
   F0 -->|"holds while gains last"| S1
   F0 --> S3
@@ -85,28 +85,28 @@ Colour shows that something moved, **not how likely the scenario is**. The likel
 | Id | Signal | State | Evidence so far | What would change it |
 | --- | --- | --- | --- | --- |
 | 1.1 | Projects leave smaller languages for mainstream ones | ◐ | Bun moved from Zig to Rust ([finding](../findings/anthropic-verification-work.md)); one case | Several independent cases |
-| 1.2 | A few languages take a growing share of generated code | ? | None | A measured share, repeated over time |
+| 1.2 | A few languages take a growing share of generated code | ◐ | Rust, TypeScript and Python grow fastest on GitHub and have the most AI involvement ([report](../reports/2026-12-23.md)); no share of the total given | A measured share, repeated over time |
 | 1.3 | Strict language profiles written for agents spread | ? | None | A widely used profile |
 | 1.4 | Productivity still improves without leaving current languages | ◐ | Resolved issues up 13.7% a year after adopting agents, borderline significant ([finding](../findings/pressures-and-barriers.md)); one study, no trend over time | Repeated measures of delivery time, with review included |
-| 2.1 | "Done" means that checks pass | ● | Described at Stripe ([finding](../findings/automated-checks.md)); secondary source | Teams going back to full review |
+| 2.1 | "Done" means that checks pass | ◐ | Described at Stripe ([finding](../findings/automated-checks.md)) through a secondary source; regraded from ● under the [method](../observatory/method.md) | A primary source, then several teams |
 | 2.2 | Large rewrites handed to agents | ● | C compiler, Bun, Messages API ([finding](../findings/anthropic-verification-work.md)); all from Anthropic | The same outside AI companies |
-| 2.3 | Specs are versioned and code is regenerated from them | ? | None | A team that documents doing it |
-| 2.4 | Teams drop line-by-line review and say what replaces it | ◐ | About 20% of generated code reviewed closely in the Messages API rewrite, checked against the old service ([finding](../findings/anthropic-verification-work.md)); one case | Several teams, with incident figures |
-| 3.1 | Tasks solved by code that is never committed | ? | None | A measured share |
+| 2.3 | Specs are versioned and code is regenerated from them | ○ | A study of 266 repositories reports no regeneration from specs, and 81.5% of spec files have a single commit ([report](../reports/2026-12-23.md)) | A team that documents doing it |
+| 2.4 | Teams drop line-by-line review and say what replaces it | ◐ | Claude Code team: about a third of changes merged with no human review ([report](../reports/2026-12-23.md)); vendor, extract only | Several teams, with incident figures |
+| 3.1 | Tasks solved by code that is never committed | ○ | Opinions found, no measurement ([report](../reports/2026-12-23.md)) | A measured share |
 | 3.2 | Agents turn their own traces into durable code | ? | None | A product that does it |
-| 4.1 | Incidents per pull request rise | ◐ | +243% reported by Faros ([finding](../findings/review-bottleneck.md)), unchecked; a study of 655 firms finds no significant rise in reported bugs | The original study |
-| 4.2 | Contracts or rules require audit or human review | ◐ | Insurers exclude or cap AI losses, and EU liability covers software ([finding](../findings/pressures-and-barriers.md)); no rule requiring human review found | A first clause or regulation |
+| 4.1 | Incidents per pull request rise | ◐ | Conflicting: Faros reports a rise, a study of 655 firms and one of 84,589 pull requests do not show it clearly ([report](../reports/2026-12-23.md)) | A study that measures incidents directly |
+| 4.2 | Contracts or rules require audit or human review | ◐ | New York's financial regulator suggests human oversight of AI-generated code, without a new obligation ([report](../reports/2026-12-23.md)) | A binding rule |
 | 5a.1 | A model vendor releases a verified language | ● | [Rattle](../languages/rattle.md), December 2026; unmaintained research preview | |
-| 5a.2 | A second vendor follows | ○ | Google DeepMind took another route: proofs on existing code ([scenario 7](07-retrofitted-proofs.md)) | A comparable release |
+| 5a.2 | A second vendor follows | ○ | Google DeepMind and Meta released proof tools for existing languages, not a language ([report](../reports/2026-12-23.md)) | A comparable release |
 | 5a.3 | A verified component of this kind runs in production | ○ | Rattle's authors advise against production use | A named deployment |
 | 5a.4 | Each model generation proves noticeably more | ◐ | Dafny proof success rose from 68% to 96% in about a year on one benchmark[^vericoding-2025] | Results on larger, less saturated benchmarks |
-| 5b.1 | A vendor ships a format humans are not meant to read | ? | None | A published format |
-| 6.1 | Agents are as reliable without text as with it | ? | None | A comparative study |
-| 7.1 | A vendor proves properties of existing production code | ● | Google DeepMind on libsignal ([scenario 7](07-retrofitted-proofs.md)); not deployed as such | |
-| 7.2 | Proofs are kept up to date as the code changes | ? | None | A project that does it over several releases |
-| 7.3 | A team outside an AI lab does it on its own code | ? | None | A documented case |
+| 5b.1 | A vendor ships a format humans are not meant to read | ○ | None found among vendors ([report](../reports/2026-12-23.md)) | A published format |
+| 6.1 | Agents are as reliable without text as with it | ○ | Best model: 66.5% writing executables directly, 97.5% through a compiler ([report](../reports/2026-12-23.md)) | The gap closing on larger programs |
+| 7.1 | A vendor proves properties of existing production code | ● | Google DeepMind on libsignal ([scenario 7](07-retrofitted-proofs.md)); Meta released a proof tool ([report](../reports/2026-12-23.md)) |  |
+| 7.2 | Proofs are kept up to date as the code changes | ○ | Announced as possible, not shown over several releases ([report](../reports/2026-12-23.md)) | A project that does it over several releases |
+| 7.3 | A team outside an AI lab does it on its own code | ◐ | One documented project, whose agents overstated what was proved ([report](../reports/2026-12-23.md)) | Documented cases at companies |
 | 8.1 | AI review replaces human review | ◐ | Used by 79.1% of firms, but on 10.8% of pull requests ([finding](../findings/pressures-and-barriers.md)) | A majority of changes |
-| 8.2 | Unreviewed merges rise while incidents stay flat | ? | None | A study measuring both |
+| 8.2 | Unreviewed merges rise while incidents stay flat | ◐ | 66% of agent pull requests in 200 public repositories merged without human review, with no clear difference in later fixes ([report](../reports/2026-12-23.md)) | A study that measures incidents, in companies |
 | 8.3 | Insurers price the risk of generated code | ○ | Some exclude or cap it instead ([finding](../findings/pressures-and-barriers.md)) | A policy that covers it on stated terms |
 
 ## The consequences
@@ -121,7 +121,7 @@ These links are reasoned arguments, not measurements. The pressures themselves a
 
 ## Objections
 
-- **Attention bias.** 2, 5a and 7 look most advanced partly because AI labs are what this base looked at most closely. Of the 24 signals, 10 have not been assessed, and several others rest on a single search.
+- **Attention bias.** 2, 5a and 7 look most advanced partly because AI labs are what this base looked at most closely. Of the 24 signals, 2 have not been assessed, and many others rest on a single search.
 - **Counting is not weighing.** One observed signal can matter more than three others.
 
 ## Keeping it up to date

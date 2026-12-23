@@ -21,8 +21,8 @@ To see how far each one has moved, open the [signal map](signal-map.md).
 | # | Scenario | What it assumes | Signal to watch |
 | --- | --- | --- | --- |
 | 1 | [Lock-in](01-lock-in.md) | Inertia wins | Share of a few languages in generated code |
-| 2 | [The specification becomes the language](02-spec-as-language.md) | Humans move up a level and stop reading code | Teams that version specs and regenerate code |
 | 8 | [Statistical trust](08-statistical-trust.md) | Failures cost less than review | Unreviewed merges rise while incidents stay flat |
+| 2 | [The specification becomes the language](02-spec-as-language.md) | Humans move up a level and stop reading code | Teams that version specs and regenerate code |
 | 7 | [Retrofitted proofs](07-retrofitted-proofs.md) | Agents can prove code nobody wrote for proof | Proofs kept up to date as the code changes |
 | 3 | [All-harness](03-all-harness.md) | Most code becomes disposable | Share of tasks solved by code that is never committed |
 | 5a | [The verified agent language](05a-verified-agent-language.md) | Proofs become cheap enough for agents to write routinely | A verified component runs in production |
@@ -49,7 +49,7 @@ They distribute by layer:
 
 Over five years: 1 and 2 dominate, 8 covers most ordinary code, 7 the critical code, 3 takes the long tail, and the real threshold is 2, because it changes what humans read without requiring a new programming language.
 
-**Revised in December 2026.** Scenario 5 was ranked fifth of six. Its first signal, a language released by a model vendor, appeared about six weeks later with [Rattle](../languages/rattle.md). The scenario was split: 5b stays near the bottom. Scenarios 7 and 8 were then added after a search on pressures and barriers. 7 ranks above 5a because it needs no migration. The dates below are unchanged, because one unmaintained research preview shows that such a language can be built, not that it will be adopted.
+**Revised in December 2026.** Scenario 5 was ranked fifth of six. Its first signal, a language released by a model vendor, appeared about six weeks later with [Rattle](../languages/rattle.md). The scenario was split: 5b stays near the bottom. Scenarios 7 and 8 were then added after a search on pressures and barriers. 7 ranks above 5a because it needs no migration. On 23 December, 8 moved ahead of 2: see the [first report](../reports/2026-12-23.md). The dates below are unchanged, because one unmaintained research preview shows that such a language can be built, not that it will be adopted.
 
 ## Earlier framing
 

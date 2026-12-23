@@ -42,6 +42,10 @@ It is the cheapest way through the [review ceiling](../concepts/review-ceiling.m
 
 State of these signals: [signal map](signal-map.md).
 
+## Evidence so far
+
+In 200 public repositories, two thirds of agent changes were merged without human review, with no clear difference in later fixes. See the [first report](../reports/2026-12-23.md), which also gives the limits of that study.
+
 ## Objections
 
 - An AI reviewer may share the blind spots of the AI author. See [producer-verifier separation](../concepts/producer-verifier-separation.md).

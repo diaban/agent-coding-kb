@@ -37,6 +37,7 @@ It changes what humans read without requiring any new programming language. It i
 
 ## Objections
 
+- **No evidence of it yet.** A 2026 study of 266 repositories reports no code regenerated from specifications. See the [first report](../reports/2026-12-23.md).
 - Natural-language specifications are ambiguous. Making them precise enough to regenerate from may recreate a programming language under another name.
 - Regeneration is not deterministic: two generations from the same spec can differ in behaviour not covered by tests. See [compilers](../precedents/compilers.md).
 - It depends entirely on test quality. See [Goodhart's law](../concepts/goodharts-law.md).

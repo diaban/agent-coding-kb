@@ -36,3 +36,8 @@ generated:
 14. **Can humans read formal contracts?** If the reviewer reads only contracts and specifications, contracts become the new code to review. See [Rattle](languages/rattle.md).
 15. **What checks a specification against intent?** A proof shows code matches its contract, not that the contract says what was meant.
 16. **What replaces the oracle?** Agent rewrites have been checked against an older implementation. What checks new software that has no predecessor? See [Anthropic's work around agent-written code](findings/anthropic-verification-work.md).
+
+## Added by the first report (December 2026)
+
+17. **How do you show that a proof is about the program that runs?** See the [first report](reports/2026-12-23.md).
+18. **What governs an agent's actions, not its code?** Deleting a database is not a code defect, and review does not catch it.

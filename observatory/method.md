@@ -35,6 +35,10 @@ Anticipate how AI changes the way software is written, checked and governed. The
 8. **Write** the report from the [template](../reports/template.md) as `reports/YYYY-MM-DD.md`. Add it to the indexes and the log.
 9. **Review** it by looking for the strongest reason it could be wrong.
 
+## Readers
+
+A report is written first for the owner of this observatory, and may be published on a blog. So it must stand on its own: no unexplained jargon, every claim sourced, and its limits stated. A blog version is a shorter text drawn from the report, on request. It keeps the grades or says in words how sure we are.
+
 ## Grading evidence
 
 | Grade | Meaning |

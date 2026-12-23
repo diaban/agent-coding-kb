@@ -100,6 +100,33 @@ sources:
 - id: alphaproof-code
   resource: https://google-deepmind.github.io/code-verification/
   title: 'AlphaProof Code: Verifying Signal''s Security at the Machine-Code Level (Google DeepMind, November 2026)'
+- id: octoverse-2026
+  resource: https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/
+  title: Octoverse 2026 (GitHub, October 2026)
+- id: khare-agent-prs
+  resource: https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges
+  title: What happens after an agent pull request merges (Siddhant Khare, December 2026)
+- id: claude-code-review
+  resource: https://claude.dev/blog/our-prs-doubled-every-45-days/
+  title: Our PRs doubled every 45 days. Here's how code review kept up. (Anthropic, December 2026)
+- id: meta-code-proof
+  resource: https://research.meta.ai/blog/code-proof-for-everybody
+  title: Code Proof For Everybody (Meta, December 2026)
+- id: nydfs-2026
+  resource: https://www.dfs.ny.gov/industry-guidance/industry-letters/20260521-heightened-cybersecurity-risks-assoc-with-frontier-ai-models
+  title: Heightened Cybersecurity Risks Associated with Frontier AI Models (NYDFS, May 2026)
+- id: sdd-practice
+  resource: https://arxiv.org/pdf/2608.25202
+  title: Spec-Driven Development as Prescribed and as Practiced (Agarwal et al., 2026)
+- id: raw-representations
+  resource: https://arxiv.org/pdf/2612.10079
+  title: 'Beyond Source Code: Can Language Models Program Raw Representations? (Yi, Song et al., December 2026)'
+- id: owl-reasoner
+  resource: https://arxiv.org/pdf/2612.07506
+  title: Building an OWL 2 DL reasoner with coding agents (December 2026)
+- id: incidents-2026
+  resource: https://www.ml4devs.com/articles/ai-generated-code-production-failures/
+  title: 'AI-Generated Code in Production: What Broke in 2026 (ML4Devs, 2026)'
 ---
 
 # Sources
@@ -138,6 +165,15 @@ sources:
 | `techrepublic-tokens` | [AI Agent Cloud Costs Are Making Enterprise Budgets Harder to Predict (TechRepublic, December 2026)](https://www.techrepublic.com/article/news-ai-agent-cloud-costs/) |
 | `vericoding-2025` | [A benchmark for vericoding: formally verified program synthesis (Bursuc et al., 2025)](https://arxiv.org/pdf/2509.22908) |
 | `alphaproof-code` | [AlphaProof Code: Verifying Signal's Security at the Machine-Code Level (Google DeepMind, November 2026)](https://google-deepmind.github.io/code-verification/) |
+| `octoverse-2026` | [Octoverse 2026 (GitHub, October 2026)](https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/) |
+| `khare-agent-prs` | [What happens after an agent pull request merges (Siddhant Khare, December 2026)](https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges) |
+| `claude-code-review` | [Our PRs doubled every 45 days. Here's how code review kept up. (Anthropic, December 2026)](https://claude.dev/blog/our-prs-doubled-every-45-days/) |
+| `meta-code-proof` | [Code Proof For Everybody (Meta, December 2026)](https://research.meta.ai/blog/code-proof-for-everybody) |
+| `nydfs-2026` | [Heightened Cybersecurity Risks Associated with Frontier AI Models (NYDFS, May 2026)](https://www.dfs.ny.gov/industry-guidance/industry-letters/20260521-heightened-cybersecurity-risks-assoc-with-frontier-ai-models) |
+| `sdd-practice` | [Spec-Driven Development as Prescribed and as Practiced (Agarwal et al., 2026)](https://arxiv.org/pdf/2608.25202) |
+| `raw-representations` | [Beyond Source Code: Can Language Models Program Raw Representations? (Yi, Song et al., December 2026)](https://arxiv.org/pdf/2612.10079) |
+| `owl-reasoner` | [Building an OWL 2 DL reasoner with coding agents (December 2026)](https://arxiv.org/pdf/2612.07506) |
+| `incidents-2026` | [AI-Generated Code in Production: What Broke in 2026 (ML4Devs, 2026)](https://www.ml4devs.com/articles/ai-generated-code-production-failures/) |
 
 ## Verification status
 
@@ -180,6 +216,15 @@ Apart from the figures marked as read in the primary source by Claude, no figure
 | Token use varies up to 30 times | [pressures-and-barriers](findings/pressures-and-barriers.md) | `techrepublic-tokens` | Secondary, read in search extracts; find the Microsoft Research study |
 | Dafny proofs: 68% to 96% in about a year | [signal-map](scenarios/signal-map.md) | `vericoding-2025` | Read in search extracts of the primary source; one version says 97% |
 | libsignal: 6 million lines of proof, 20,000 of specification | [07-retrofitted-proofs](scenarios/07-retrofitted-proofs.md) | `alphaproof-code` | Read in the primary source by Claude, first part of the page only; vendor's own figure |
+| GitHub: 40% of pull requests started by agents; growth by language | [report 1](reports/2026-12-23.md) | `octoverse-2026` | Read in the primary source by Claude; vendor's own figure |
+| 84,589 pull requests: 34% and 59% reviewed, 13.7% and 7.0% reverted or fixed | [report 1](reports/2026-12-23.md) | `khare-agent-prs` | Read in the primary source by Claude; single author, AI labelling |
+| Anthropic: a third without human review, reverts 4.9 to 1.6 per 1,000 | [report 1](reports/2026-12-23.md) | `claude-code-review` | Read in search extracts of the primary source; vendor's own figure |
+| Specifications: 266 repositories, 81.5% committed once | [report 1](reports/2026-12-23.md) | `sdd-practice` | Read in the primary source by Claude, first part of the paper |
+| Executables: 66.5% directly, 97.5% through a compiler | [report 1](reports/2026-12-23.md) | `raw-representations` | Read in the primary source by Claude |
+| Meta: release of a proof tool | [report 1](reports/2026-12-23.md) | `meta-code-proof` | Read in search extracts of the primary source |
+| NYDFS letter on AI-generated code | [report 1](reports/2026-12-23.md) | `nydfs-2026` | Read in search extracts of the primary source |
+| Agents overstating proofs | [report 1](reports/2026-12-23.md) | `owl-reasoner` | Read in search extracts of the primary source |
+| Incidents caused by agent actions | [report 1](reports/2026-12-23.md) | `incidents-2026` | Secondary, read in search extracts; not checked |
 
 ## Main weakness
 

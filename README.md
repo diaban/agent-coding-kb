@@ -18,7 +18,7 @@ An observatory of how AI changes the way software is written, checked and govern
 - **What we expect:** the [forecasts](observatory/forecasts.md), dated and scored
 - **What happened:** the [observations](observatory/observations.md)
 - **How it works:** the [method](observatory/method.md)
-- **Reports:** [all reports](reports/index.md); the first is still to be written
+- **Reports:** [all reports](reports/index.md); the latest is [Report 1](reports/2026-12-23.md)
 
 ## Thesis
 
