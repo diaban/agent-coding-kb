@@ -1,3 +1,16 @@
+---
+type: Scenario
+title: 'Scenario 2: the specification becomes the language'
+description: Specifications and tests become what humans read; code is regenerated.
+tags:
+- scenarios
+- specification
+status: draft
+generated:
+  by: claude/claude-fable-5-2
+  at: '2026-11-10T19:50:00Z'
+---
+
 # Scenario 2: the specification becomes the language
 
 ## Claim
@@ -19,10 +32,12 @@ It changes what humans read without requiring any new programming language. It i
 
 - Teams that version specs and regenerate code on each change.
 - Full rewrites and migrations handed to agents. Google is reported to have announced a complex migration running six times faster than a year earlier; this figure has no source in the synthesis (see [sources](../sources.md)).
+- Teams that drop line-by-line review and say what replaces it. See [review ceiling](../concepts/review-ceiling.md).
 - "Done" defined as commands that must pass (already visible, see [automated checks](../findings/automated-checks.md)).
 
 ## Objections
 
+- **No evidence of it yet.** A 2026 study of 266 repositories reports no code regenerated from specifications. See the [first report](../reports/2026-12-23.md).
 - Natural-language specifications are ambiguous. Making them precise enough to regenerate from may recreate a programming language under another name.
 - Regeneration is not deterministic: two generations from the same spec can differ in behaviour not covered by tests. See [compilers](../precedents/compilers.md).
 - It depends entirely on test quality. See [Goodhart's law](../concepts/goodharts-law.md).

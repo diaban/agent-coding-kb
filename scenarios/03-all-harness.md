@@ -1,3 +1,16 @@
+---
+type: Scenario
+title: 'Scenario 3: all-harness'
+description: Most code becomes disposable under an agent harness; software splits into two layers.
+tags:
+- scenarios
+- harness
+status: draft
+generated:
+  by: claude/claude-fable-5-2
+  at: '2026-11-10T19:50:00Z'
+---
+
 # Scenario 3: all-harness
 
 ## Claim
@@ -38,7 +51,7 @@ When the frequency of a task multiplied by the cost of reasoning exceeds the cos
 
 ## Objections
 
-- If this scenario wins broadly, a dedicated agent language ([scenario 5](05-language-under-the-language.md)) loses much of its interest.
+- If this scenario wins broadly, a dedicated agent language ([scenario 5a](05a-verified-agent-language.md) or [5b](05b-language-under-the-language.md)) loses much of its interest.
 - Run-time control assumes actions are reversible, which many real-world actions are not.
 
 ## Related

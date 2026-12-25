@@ -1,3 +1,15 @@
+---
+type: Open Questions
+title: Open questions
+description: Questions this knowledge base does not answer.
+tags:
+- open-questions
+status: draft
+generated:
+  by: claude/claude-fable-5-2
+  at: '2026-11-10T19:50:00Z'
+---
+
 # Open questions
 
 ## From the second synthesis
@@ -18,3 +30,14 @@
 11. **What would make adoption go backwards?** Which incident rate or cost would lead teams to restore systematic review? See [scenario 4](scenarios/04-backlash.md).
 12. **Is the lock-in loop measurable?** Is the share of a few languages in generated code actually rising?
 13. **What happens to existing code?** Both syntheses reason about new code. Most code in production was written by humans and has to be maintained.
+
+## Added after the release of Rattle (December 2026)
+
+14. **Can humans read formal contracts?** If the reviewer reads only contracts and specifications, contracts become the new code to review. See [Rattle](languages/rattle.md).
+15. **What checks a specification against intent?** A proof shows code matches its contract, not that the contract says what was meant.
+16. **What replaces the oracle?** Agent rewrites have been checked against an older implementation. What checks new software that has no predecessor? See [Anthropic's work around agent-written code](findings/anthropic-verification-work.md).
+
+## Added by the first report (December 2026)
+
+17. **How do you show that a proof is about the program that runs?** See the [first report](reports/2026-12-23.md).
+18. **What governs an agent's actions, not its code?** Deleting a database is not a code defect, and review does not catch it.

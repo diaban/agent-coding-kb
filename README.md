@@ -1,12 +1,30 @@
-# Agent coding knowledge base
+---
+type: Overview
+title: Agent coding observatory
+description: Purpose, thesis and map of an observatory of trends in AI-assisted software development.
+tags:
+- overview
+status: draft
+generated:
+  by: claude/claude-fable-5-2
+  at: '2026-11-10T19:50:00Z'
+---
 
-Notes on what happens to software practice and programming languages once agents write most of the code and humans read little of it.
+# Agent coding observatory
+
+An observatory of how AI changes the way software is written, checked and governed. It follows a set of signals, compares possible futures, and produces reports that help anticipate the next changes.
+
+- **What is moving now:** the [signal map](scenarios/signal-map.md)
+- **What we expect:** the [forecasts](observatory/forecasts.md), dated and scored
+- **What happened:** the [observations](observatory/observations.md)
+- **How it works:** the [method](observatory/method.md)
+- **Reports:** [all reports](reports/index.md); the latest is [Report 1](reports/2026-12-23.md)
 
 ## Thesis
 
 Code is less and less read by humans, yet agents keep writing it in languages designed to be read by humans. That gap is held in place by inertia: community, ecosystems, and above all the training data that makes models best at the most popular languages.
 
-This knowledge base asks what that tension produces over time, and which thresholds ("singularities") it could cross: stricter versions of today's languages, specifications replacing code as the thing humans read, an all-harness world of disposable code, a language built for agents, or no language at all.
+This observatory asks what that tension produces over time, and which thresholds ("singularities") it could cross: stricter versions of today's languages, specifications replacing code as the thing humans read, an all-harness world of disposable code, a language built for agents, or no language at all.
 
 Two positions structure the notes:
 
@@ -17,14 +35,26 @@ Two positions structure the notes:
 
 | Folder | What it holds |
 | --- | --- |
-| [findings/](findings/) | What the numbers say today: share of AI-written code, the review bottleneck, the shift to automated checks |
-| [concepts/](concepts/) | The ideas the argument rests on |
-| [precedents/](precedents/README.md) | Industries that automated production before software did |
-| [scenarios/](scenarios/README.md) | Six possible futures, with the signals that would confirm each |
-| [languages/](languages/) | What actually limits agents in current languages, existing projects, the cold-start problem |
+| [observatory/](observatory/index.md) | The method, the log of observations and the forecasts |
+| [reports/](reports/index.md) | Dated reports, and the template they follow |
+| [findings/](findings/index.md) | What the numbers say today: share of AI-written code, the review bottleneck, the shift to automated checks |
+| [concepts/](concepts/index.md) | The ideas the argument rests on |
+| [precedents/](precedents/overview.md) | Industries that automated production before software did |
+| [scenarios/](scenarios/overview.md) | Nine possible futures, with a [signal map](scenarios/signal-map.md) showing how far each has moved |
+| [languages/](languages/index.md) | What actually limits agents in current languages, existing projects, the cold-start problem |
 | [open-questions.md](open-questions.md) | What this base does not answer |
 | [sources.md](sources.md) | Every figure, its source, and whether it has been checked |
-| [archive/v1.md](archive/v1.md) | The first synthesis (in French), kept unchanged |
+| [archive/v1.md](archive/v1.md) | The first synthesis (in French), body unchanged, marked `deprecated` |
+
+## Format
+
+This repository is an [Open Knowledge Format](https://github.com/GoogleCloudPlatform/open-knowledge-format) (OKF) v0.2 bundle: plain markdown files with YAML frontmatter, readable by people and by agents.
+
+- Every note is a concept with a `type`, `title`, `description` and `tags`.
+- [index.md](index.md) lists the whole bundle; each folder has its own `index.md`. [log.md](log.md) records changes.
+- `sources` in the frontmatter lists what a note relies on, and footnotes in the body point to those entries.
+- `generated` says who wrote the note. No note carries a `verified` field yet, which in OKF means **unverified**. All notes are `status: draft`.
+- Findings carry a `stale_after` date, because their figures age quickly.
 
 ## How to read a note
 
@@ -37,8 +67,8 @@ Each note follows the same template:
 
 ## Status of the content
 
-- Figures come from the second synthesis document (November 2026). Most were taken from one secondary compilation and have **not** been checked against primary sources. [sources.md](sources.md) tracks the status of each.
-- Scenarios and their ranking are judgments, not forecasts.
+- The oldest figures come from the second synthesis document (November 2026), mostly through one secondary compilation, and have **not** been checked against primary sources. Several added in December 2026 were read in the primary source by Claude. No person has checked any. [sources.md](sources.md) tracks the status of each.
+- Scenarios and their ranking are judgments, not forecasts. Forecasts are kept [apart](observatory/forecasts.md), with a date and a probability.
 - Dates attached to future stages are estimates.
 
 ## What changed since v1

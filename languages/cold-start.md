@@ -1,3 +1,16 @@
+---
+type: Concept
+title: The cold-start problem
+description: A new agent language has no training data; three routes to reduce that cost.
+tags:
+- languages
+- training-data
+status: draft
+generated:
+  by: claude/claude-fable-5-2
+  at: '2026-11-10T19:50:00Z'
+---
+
 # The cold-start problem
 
 ## Claim
@@ -24,4 +37,4 @@ Compiling to existing languages solves the ecosystem problem, not the training-d
 ## Related
 
 - [Inertia and lock-in](../concepts/inertia-lock-in.md)
-- [Scenario 5](../scenarios/05-language-under-the-language.md)
+- [Scenario 5a](../scenarios/05a-verified-agent-language.md) and [scenario 5b](../scenarios/05b-language-under-the-language.md)

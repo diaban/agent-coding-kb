@@ -1,3 +1,16 @@
+---
+type: Precedent
+title: Compilers
+description: Compilers made assembly unread; where that analogy with agents breaks.
+tags:
+- precedents
+- determinism
+status: draft
+generated:
+  by: claude/claude-fable-5-2
+  at: '2026-11-10T19:50:00Z'
+---
+
 # Compilers
 
 ## What was automated
@@ -24,8 +37,10 @@ This is the weakest point of the whole argument and should be stated plainly.
 
 Trust in a compiler transfers from one compilation to the next. Trust in an agent does not transfer in the same way. So "code becomes unread like assembly" only holds if per-output verification is strong enough to stand in for tool-level correctness.
 
+A proof checker offers a way around this: the generator stays unpredictable, but a deterministic tool accepts or refuses each output. See [the review ceiling](../concepts/review-ceiling.md).
+
 ## Related
 
-- [Precedents overview](README.md)
+- [Precedents overview](overview.md)
 - [Verification bottleneck](../concepts/verification-bottleneck.md)
 - [Scenario 2: the specification becomes the language](../scenarios/02-spec-as-language.md)

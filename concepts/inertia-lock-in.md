@@ -1,3 +1,16 @@
+---
+type: Concept
+title: Inertia and lock-in
+description: 'Why agents keep writing human languages: a self-reinforcing lock-in.'
+tags:
+- lock-in
+- training-data
+status: draft
+generated:
+  by: claude/claude-fable-5-2
+  at: '2026-11-10T19:50:00Z'
+---
+
 # Inertia and lock-in
 
 ## Claim
@@ -23,6 +36,7 @@ Each turn of the loop raises the cost of entry for any new language. A language 
 
 ## What could break it
 
+- A stall in the productivity gains available inside current languages. See [scenario 1](../scenarios/01-lock-in.md).
 - A strict profile of an existing language, which reuses the data. See [cold start](../languages/cold-start.md).
 - Verified synthetic data, which lets a language with strong guarantees generate its own training corpus.
 - A decision by a company that trains models. Whoever trains the models largely decides which language agents master.
@@ -35,4 +49,5 @@ Each turn of the loop raises the cost of entry for any new language. A language 
 ## Related
 
 - [Scenario 1: lock-in](../scenarios/01-lock-in.md)
-- [Scenario 5: the language under the language](../scenarios/05-language-under-the-language.md)
+- [Scenario 5a: the verified agent language](../scenarios/05a-verified-agent-language.md)
+- [Scenario 5b: the language under the language](../scenarios/05b-language-under-the-language.md)
