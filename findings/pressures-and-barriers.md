@@ -48,6 +48,9 @@ The pressure for productivity is real, and so is the limit it runs into: a large
 - **Attackers.** RAND reports that advanced AI finds vulnerabilities faster than defenders can fix them.[^rand-hardening-2026] This makes the absence of flaws more valuable than their quick repair.
 - **Liability.** Since December 2026, EU product liability covers software without proof of negligence, and a defect can be presumed if the producer does not disclose the evidence a court orders.[^aisigil-liability] That rewards keeping evidence. It does not require human review.
 
+- **Supply from AI labs.** Anthropic, Google DeepMind and Meta all published proof work in late 2026 ([report](../reports/2026-12-23.md)), without visible demand from the market. Selling agents that can be trusted with more, and training models against an automatic checker, are plausible motives, not stated ones.
+- **Old code.** Agents make some migrations affordable, as with Bun and Anthropic's API ([finding](anthropic-verification-work.md)). Few cases, all from one company.
+
 ### What holds back
 
 - **Insurers.** Standard US general liability forms now offer exclusions for generative AI, and some insurers cap AI losses at around 10% of cyber limits.[^stepto-insurance]

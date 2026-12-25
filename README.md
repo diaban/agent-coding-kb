@@ -35,7 +35,7 @@ Two positions structure the notes:
 
 | Folder | What it holds |
 | --- | --- |
-| [observatory/](observatory/index.md) | The method, the log of observations and the forecasts |
+| [observatory/](observatory/index.md) | The method, observations, forecasts, projects to watch and related work |
 | [reports/](reports/index.md) | Dated reports, and the template they follow |
 | [findings/](findings/index.md) | What the numbers say today: share of AI-written code, the review bottleneck, the shift to automated checks |
 | [concepts/](concepts/index.md) | The ideas the argument rests on |

@@ -29,6 +29,8 @@ These are Claude's judgments, first set on 22 December 2026 and revised on 23 De
 | P9 | GitHub reports more than 55% of pull requests started by agents | 2027-12-31 | 75% | 2.4 | GitHub publication |
 | P10 | A public incident involves code presented as proved | 2027-12-31 | 35% | 7.3 | Public account of the incident |
 
+For P3, the AWS proofs known in December 2026 do not settle it: AWS does not say that agents wrote them.
+
 For P6, guidance that creates no obligation does not count: the New York letter of May 2026 does not settle it.
 
 ## Settled

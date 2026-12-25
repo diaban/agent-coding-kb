@@ -1,5 +1,9 @@
 # Bundle Update Log
 
+## 2026-12-25
+* **Creation**: Added [projects to watch](/observatory/projects-to-watch.md) and [related work](/observatory/related-work.md).
+* **Update**: Raised signals 7.2 and 7.3 and added two forces, AI labs and affordable migrations, to the [signal map](/scenarios/signal-map.md). To be corrected in the next report: the first one missed proofs already in production.
+
 ## 2026-12-23
 * **Creation**: Published the [first report](/reports/2026-12-23.md).
 * **Update**: Assessed eight new signals and regraded one in the [signal map](/scenarios/signal-map.md), revised three [forecasts](/observatory/forecasts.md) and added three, and moved scenario 8 ahead of 2.

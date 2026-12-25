@@ -127,6 +127,54 @@ sources:
 - id: incidents-2026
   resource: https://www.ml4devs.com/articles/ai-generated-code-production-failures/
   title: 'AI-Generated Code in Production: What Broke in 2026 (ML4Devs, 2026)'
+- id: kani-ase-2026
+  resource: https://cdn.amazon.science/05/be/d3a0c9c241e1b6ffbf5b2e6eddb4/scipub-approval152129-47347564-kani-a-model-checker-for-rust.pdf
+  title: 'Kani: A Model Checker for Rust (Delmas et al., ASE 2026)'
+- id: aws-verus
+  resource: https://wpnews.pro/news/formally-verifying-authorization-decisions-with-verus
+  title: Formally verifying authorization decisions with Verus (copy of an Amazon Science article of 10 December 2026)
+- id: pdd-kit
+  resource: https://alphasignal.ai/news/microsoft-s-pdd-kit-makes-formal-math-proofs-a-gate-for-ai-rust-code
+  title: Microsoft's PDD Kit Makes Formal Math Proofs a Gate for AI Rust Code (AlphaSignal, October 2026)
+- id: verification-tools
+  resource: https://pasqualepillitteri.it/en/news/44078/formal-software-verification-tools-compared
+  title: Formal software verification tools compared (December 2026)
+- id: agentcore-policy
+  resource: https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/policy-getting-started.html
+  title: Getting started with Policy in AgentCore (AWS documentation)
+- id: agent-sandboxes
+  resource: https://openchamber.dev/blog/claude-code-hooks-permissions-sandbox/
+  title: Claude Code Hooks, Permissions and Sandbox Compared (OpenChamber, December 2026)
+- id: sandbox-escapes
+  resource: https://novee.security/blog/breaking-ai-agent-sandboxes/
+  title: Breaking Claude Code, Gemini CLI and Codex Sandboxes (Novee, 2026)
+- id: tacit
+  resource: https://arxiv.org/abs/2603.00991
+  title: Tracking Capabilities for Safer Agents (EPFL, 2026)
+- id: care
+  resource: https://pith.science/paper/2607.21642
+  title: 'CARE: Pre-Execution Command Verification for Shell-Executing LLM Agents (review page, 2026)'
+- id: dryrun
+  resource: https://github.com/HMAKT99/DryRun
+  title: DryRun, GitHub repository
+- id: treude-2026
+  resource: https://arxiv.org/pdf/2612.01434
+  title: Software Engineering After Human Comprehension? Review the Checks Instead of Code (Treude, 2026)
+- id: monperrus-2026
+  resource: https://arxiv.org/pdf/2606.13175
+  title: 'The End of Code Review: Coding Agents Supersede Human Inspection (Monperrus, June 2026)'
+- id: schneider-2026
+  resource: https://raskell.io/articles/what-programming-languages-become-when-ai-writes-the-code/
+  title: The Last Programming Language Might Not Be for Humans (Schneider, April 2026)
+- id: se-2030
+  resource: https://dl.acm.org/doi/full/10.1145/3731559
+  title: A 2030 Roadmap for Software Engineering (ACM TOSEM, 2025)
+- id: predictions-tracker
+  resource: https://github.com/vandontduong/ai-predictions-tracker
+  title: AI Predictions Tracker, GitHub repository
+- id: ai2027-tracker
+  resource: https://ai2027tracker.com/
+  title: AI 2027 Tracker
 ---
 
 # Sources
@@ -174,6 +222,22 @@ sources:
 | `raw-representations` | [Beyond Source Code: Can Language Models Program Raw Representations? (Yi, Song et al., December 2026)](https://arxiv.org/pdf/2612.10079) |
 | `owl-reasoner` | [Building an OWL 2 DL reasoner with coding agents (December 2026)](https://arxiv.org/pdf/2612.07506) |
 | `incidents-2026` | [AI-Generated Code in Production: What Broke in 2026 (ML4Devs, 2026)](https://www.ml4devs.com/articles/ai-generated-code-production-failures/) |
+| `kani-ase-2026` | [Kani: A Model Checker for Rust (Delmas et al., ASE 2026)](https://cdn.amazon.science/05/be/d3a0c9c241e1b6ffbf5b2e6eddb4/scipub-approval152129-47347564-kani-a-model-checker-for-rust.pdf) |
+| `aws-verus` | [Formally verifying authorization decisions with Verus (copy of an Amazon Science article of 10 December 2026)](https://wpnews.pro/news/formally-verifying-authorization-decisions-with-verus) |
+| `pdd-kit` | [Microsoft's PDD Kit Makes Formal Math Proofs a Gate for AI Rust Code (AlphaSignal, October 2026)](https://alphasignal.ai/news/microsoft-s-pdd-kit-makes-formal-math-proofs-a-gate-for-ai-rust-code) |
+| `verification-tools` | [Formal software verification tools compared (December 2026)](https://pasqualepillitteri.it/en/news/44078/formal-software-verification-tools-compared) |
+| `agentcore-policy` | [Getting started with Policy in AgentCore (AWS documentation)](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/policy-getting-started.html) |
+| `agent-sandboxes` | [Claude Code Hooks, Permissions and Sandbox Compared (OpenChamber, December 2026)](https://openchamber.dev/blog/claude-code-hooks-permissions-sandbox/) |
+| `sandbox-escapes` | [Breaking Claude Code, Gemini CLI and Codex Sandboxes (Novee, 2026)](https://novee.security/blog/breaking-ai-agent-sandboxes/) |
+| `tacit` | [Tracking Capabilities for Safer Agents (EPFL, 2026)](https://arxiv.org/abs/2603.00991) |
+| `care` | [CARE: Pre-Execution Command Verification for Shell-Executing LLM Agents (review page, 2026)](https://pith.science/paper/2607.21642) |
+| `dryrun` | [DryRun, GitHub repository](https://github.com/HMAKT99/DryRun) |
+| `treude-2026` | [Software Engineering After Human Comprehension? Review the Checks Instead of Code (Treude, 2026)](https://arxiv.org/pdf/2612.01434) |
+| `monperrus-2026` | [The End of Code Review: Coding Agents Supersede Human Inspection (Monperrus, June 2026)](https://arxiv.org/pdf/2606.13175) |
+| `schneider-2026` | [The Last Programming Language Might Not Be for Humans (Schneider, April 2026)](https://raskell.io/articles/what-programming-languages-become-when-ai-writes-the-code/) |
+| `se-2030` | [A 2030 Roadmap for Software Engineering (ACM TOSEM, 2025)](https://dl.acm.org/doi/full/10.1145/3731559) |
+| `predictions-tracker` | [AI Predictions Tracker, GitHub repository](https://github.com/vandontduong/ai-predictions-tracker) |
+| `ai2027-tracker` | [AI 2027 Tracker](https://ai2027tracker.com/) |
 
 ## Verification status
 
@@ -225,6 +289,9 @@ Apart from the figures marked as read in the primary source by Claude, no figure
 | NYDFS letter on AI-generated code | [report 1](reports/2026-12-23.md) | `nydfs-2026` | Read in search extracts of the primary source |
 | Agents overstating proofs | [report 1](reports/2026-12-23.md) | `owl-reasoner` | Read in search extracts of the primary source |
 | Incidents caused by agent actions | [report 1](reports/2026-12-23.md) | `incidents-2026` | Secondary, read in search extracts; not checked |
+| Kani: more than 16,000 checks per change on the Rust standard library | [projects-to-watch](observatory/projects-to-watch.md) | `kani-ase-2026` | Read in the primary source by Claude; AWS authors |
+| AWS: proofs on the production authorization engine | [projects-to-watch](observatory/projects-to-watch.md) | `aws-verus` | Secondary copy read; the Amazon article was not opened |
+| Agent sandboxes on or off by default | [projects-to-watch](observatory/projects-to-watch.md) | `agent-sandboxes` | Secondary, read in search extracts |
 
 ## Main weakness
 

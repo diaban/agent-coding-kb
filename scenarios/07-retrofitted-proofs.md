@@ -46,7 +46,7 @@ State of these signals: [signal map](signal-map.md).
 ## Objections
 
 - **A proof can be about the wrong thing.** In one project, the proved code was not the code that ran. See the [first report](../reports/2026-12-23.md).
-- One case, on a protocol whose security was already well studied. Most software has no such specification.
+- The DeepMind case concerns a protocol whose security was already well studied. AWS proofs exist too ([projects to watch](../observatory/projects-to-watch.md)), but it is not known whether agents wrote them. Most software has no such specification.
 - The verified program is a small command-line wrapper around the library. Results carry over to the phone apps only if those behave the same way.[^alphaproof-code]
 - Group messaging, several devices and threads are not covered.[^alphaproof-code]
 - Human effort and cost were not found in the part of the page that was read.

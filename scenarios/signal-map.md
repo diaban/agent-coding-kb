@@ -8,7 +8,7 @@ tags:
 status: draft
 generated:
   by: claude/claude-opus-5-6
-  at: '2026-12-23T03:15:00Z'
+  at: '2026-12-25T13:00:00Z'
 stale_after: '2027-03-22T00:00:00Z'
 sources:
 - id: vericoding-2025
@@ -18,7 +18,7 @@ sources:
 
 # Signal map
 
-As of 23 December 2026, scenarios 2, 5a and 7 have confirmed signals, 1, 4 and 8 have partial ones, and nothing was observed for 3, 5b and 6. The [first report](../reports/2026-12-23.md) explains each change.
+As of 25 December 2026, scenarios 2, 5a and 7 have confirmed signals, 1, 4 and 8 have partial ones, and nothing was observed for 3, 5b and 6. The [first report](../reports/2026-12-23.md) explains most states. Signals 7.2 and 7.3 were raised after it, with evidence it had missed.
 
 ## The map
 
@@ -28,10 +28,12 @@ flowchart TB
   F2(["Human review caps the gains"])
   F4(["AI finds flaws faster than they are fixed"])
   F5(["Liability and insurers"])
+  F6(["AI labs supply proof tools"])
+  F7(["Migrations become affordable"])
   F1(["Models know popular languages best"])
   S1["<b>1 Lock-in</b><br/>◐ ◐ ? ◐"]
   S8["<b>8 Statistical trust</b><br/>◐ ◐ ○"]
-  S7["<b>7 Retrofitted proofs</b><br/>● ○ ◐"]
+  S7["<b>7 Retrofitted proofs</b><br/>● ● ●"]
   S2["<b>2 Spec as language</b><br/>◐ ● ○ ◐"]
   S3["<b>3 All-harness</b><br/>○ ?"]
   S5A["<b>5a Verified agent language</b><br/>● ○ ○ ◐"]
@@ -47,6 +49,9 @@ flowchart TB
   F2 --> S5A
   F4 --> S7
   F5 --> S4
+  F6 --> S7
+  F6 --> S5A
+  F7 --> S1
   S8 -->|"if it fails visibly"| S4
   S1 -->|"no migration"| S7
   S7 -->|"humans read specs"| S2
@@ -61,12 +66,12 @@ flowchart TB
   classDef seen fill:#1a7f4b,stroke:#0f5132,color:#ffffff
   classDef part fill:#f2b84b,stroke:#8a5a00,color:#1f1f1f
   classDef unk fill:#e6e6e6,stroke:#777777,color:#1f1f1f
-  class F0,F2,F4,F5,F1 force
+  class F0,F2,F4,F5,F6,F7,F1 force
   class S7,S2,S5A seen
   class S1,S8,S4 part
   class S3,S5B,S6 unk
-  linkStyle 10,11,12 stroke:#1a7f4b,stroke-width:3px
-  linkStyle 13,14,15,16,17,18 stroke:#b3392f,stroke-width:2px
+  linkStyle 13,14,15 stroke:#1a7f4b,stroke-width:3px
+  linkStyle 16,17,18,19,20,21 stroke:#b3392f,stroke-width:2px
 ```
 
 **Reading it.** White: a pressure. Boxes: scenarios, with one symbol per signal, in the order of the table below. Green arrow: helps. Red line ending in a cross: undercuts.
@@ -103,8 +108,8 @@ Colour shows that something moved, **not how likely the scenario is**. The likel
 | 5b.1 | A vendor ships a format humans are not meant to read | ○ | None found among vendors ([report](../reports/2026-12-23.md)) | A published format |
 | 6.1 | Agents are as reliable without text as with it | ○ | Best model: 66.5% writing executables directly, 97.5% through a compiler ([report](../reports/2026-12-23.md)) | The gap closing on larger programs |
 | 7.1 | A vendor proves properties of existing production code | ● | Google DeepMind on libsignal ([scenario 7](07-retrofitted-proofs.md)); Meta released a proof tool ([report](../reports/2026-12-23.md)) |  |
-| 7.2 | Proofs are kept up to date as the code changes | ○ | Announced as possible, not shown over several releases ([report](../reports/2026-12-23.md)) | A project that does it over several releases |
-| 7.3 | A team outside an AI lab does it on its own code | ◐ | One documented project, whose agents overstated what was proved ([report](../reports/2026-12-23.md)) | Documented cases at companies |
+| 7.2 | Proofs are kept up to date as the code changes | ● | Kani checks run on every code change in several projects, including Firecracker ([projects](../observatory/projects-to-watch.md)); bounded checks, not always full proofs | The same with full proofs written by agents |
+| 7.3 | A team outside an AI lab does it on its own code | ● | AWS on its authorization engine, and several open source projects ([projects](../observatory/projects-to-watch.md)) | Adoption outside Rust |
 | 8.1 | AI review replaces human review | ◐ | Used by 79.1% of firms, but on 10.8% of pull requests ([finding](../findings/pressures-and-barriers.md)) | A majority of changes |
 | 8.2 | Unreviewed merges rise while incidents stay flat | ◐ | 66% of agent pull requests in 200 public repositories merged without human review, with no clear difference in later fixes ([report](../reports/2026-12-23.md)) | A study that measures incidents, in companies |
 | 8.3 | Insurers price the risk of generated code | ○ | Some exclude or cap it instead ([finding](../findings/pressures-and-barriers.md)) | A policy that covers it on stated terms |
